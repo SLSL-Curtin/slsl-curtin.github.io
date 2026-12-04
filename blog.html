@@ -1,0 +1,1071 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en-AU" xml:lang="en-AU"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>Blog – Soil &amp; Landscape Science Laboratory</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<link href="./images/site/favicon.svg" rel="icon" type="image/svg+xml">
+<script src="site_libs/quarto-listing/list.min.js"></script>
+<script src="site_libs/quarto-listing/quarto-listing.js"></script>
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-d77d3ccd97d6e1a4e002a6597c9edc97.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+<script>
+
+  window.document.addEventListener("DOMContentLoaded", function (_event) {
+    const listingTargetEl = window.document.querySelector('#listing-listing .list');
+    if (!listingTargetEl) {
+      // No listing discovered, do not attach.
+      return; 
+    }
+
+    const options = {
+      valueNames: ['listing-image','listing-date','listing-title','listing-subtitle','listing-categories',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
+      
+      searchColumns: ["listing-title","listing-author","listing-date","listing-image","listing-description","listing-categories"],
+    };
+
+    window['quarto-listings'] = window['quarto-listings'] || {};
+    window['quarto-listings']['listing-listing'] = new List('listing-listing', options);
+
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  });
+  </script>
+<style>html{ scroll-behavior: smooth; }</style>
+<style>
+
+      .quarto-title-block .quarto-title-banner h1,
+      .quarto-title-block .quarto-title-banner h2,
+      .quarto-title-block .quarto-title-banner h3,
+      .quarto-title-block .quarto-title-banner h4,
+      .quarto-title-block .quarto-title-banner h5,
+      .quarto-title-block .quarto-title-banner h6
+      {
+        color: #EEF2EE;
+      }
+
+      .quarto-title-block .quarto-title-banner {
+        color: #EEF2EE;
+background: #14211C;
+      }
+</style>
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+<link rel="alternate" type="application/rss+xml" title="Soil &amp; Landscape Science Laboratory" href="blog.xml" data-external="1"></head>
+
+<body class="nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top quarto-banner">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Site">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a href="./index.html" class="navbar-brand navbar-brand-logo">
+    <img src="./images/site/slsl_banner.png" alt="Soil and Landscape Science Laboratory, Curtin University" class="navbar-logo light-content">
+    <img src="./images/site/slsl_banner.png" alt="Soil and Landscape Science Laboratory, Curtin University" class="navbar-logo dark-content">
+    </a>
+  </div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="./research/index.html"> 
+<span class="menu-text">Research</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./people.html"> 
+<span class="menu-text">People</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./publications.html"> 
+<span class="menu-text">Publications</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./facilities.html"> 
+<span class="menu-text">Facilities</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./tools.html"> 
+<span class="menu-text">Tools and maps</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./teaching/index.html"> 
+<span class="menu-text">Teaching</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link active" href="./blog.html" aria-current="page"> 
+<span class="menu-text">Blog</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./study-with-us.html"> 
+<span class="menu-text">Study with us</span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+            <div id="quarto-search" class="" title="Search"></div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<header id="title-block-header" class="quarto-title-block default page-columns page-full">
+  <div class="quarto-title-banner page-columns page-full">
+    <div class="quarto-title column-page-left">
+      <h1 class="title">Blog</h1>
+            <p class="subtitle lead">New findings, field and laboratory work in progress, and notes on teaching.</p>
+                      </div>
+  </div>
+    
+  
+  <div class="quarto-title-meta column-page-left">
+
+      
+    
+      
+    </div>
+    
+  
+  </header><div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-full page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+    <h5 class="quarto-listing-category-title">Categories</h5><div class="quarto-listing-category category-default"><div class="category" data-category="">All <span class="quarto-category-count">(8)</span></div><div class="category" data-category="QUk=">AI <span class="quarto-category-count">(1)</span></div><div class="category" data-category="YmlvZ2VvY2hlbWljYWwlMjBtb2RlbGxpbmc=">biogeochemical modelling <span class="quarto-category-count">(1)</span></div><div class="category" data-category="Y2FyYm9uJTIwc2F0dXJhdGlvbg==">carbon saturation <span class="quarto-category-count">(1)</span></div><div class="category" data-category="Y2xheSUyMGFtZW5kbWVudA==">clay amendment <span class="quarto-category-count">(1)</span></div><div class="category" data-category="ZWNvc3lzdGVtJTIwbW9uaXRvcmluZw==">ecosystem monitoring <span class="quarto-category-count">(1)</span></div><div class="category" data-category="Z2Vvc3BhdGlhbCUyMHNjaWVuY2U=">geospatial science <span class="quarto-category-count">(1)</span></div><div class="category" data-category="aHlkcm9sb2d5">hydrology <span class="quarto-category-count">(1)</span></div><div class="category" data-category="SW5kaWdlbm91cyUyMGtub3dsZWRnZQ==">Indigenous knowledge <span class="quarto-category-count">(2)</span></div><div class="category" data-category="bGFuZHNjYXBlJTIwc2NpZW5jZQ==">landscape science <span class="quarto-category-count">(2)</span></div><div class="category" data-category="TElCUw==">LIBS <span class="quarto-category-count">(1)</span></div><div class="category" data-category="bWFjaGluZSUyMGxlYXJuaW5n">machine learning <span class="quarto-category-count">(1)</span></div><div class="category" data-category="bWljcm9iaW9tZQ==">microbiome <span class="quarto-category-count">(1)</span></div><div class="category" data-category="bWluZXJhbG9neQ==">mineralogy <span class="quarto-category-count">(1)</span></div><div class="category" data-category="UGhEJTIwcmVzZWFyY2g=">PhD research <span class="quarto-category-count">(1)</span></div><div class="category" data-category="c2FuZHklMjBzb2lscw==">sandy soils <span class="quarto-category-count">(1)</span></div><div class="category" data-category="U0RHcw==">SDGs <span class="quarto-category-count">(2)</span></div><div class="category" data-category="c2Vuc2luZw==">sensing <span class="quarto-category-count">(1)</span></div><div class="category" data-category="c29pbCUyMGJpb2xvZ3k=">soil biology <span class="quarto-category-count">(1)</span></div><div class="category" data-category="c29pbCUyMGNhcmJvbg==">soil carbon <span class="quarto-category-count">(3)</span></div><div class="category" data-category="c29pbCUyMGNhcmJvbiUyMG1vZGVsbGluZw==">soil carbon modelling <span class="quarto-category-count">(1)</span></div><div class="category" data-category="c29pbCUyMGhlYWx0aA==">soil health <span class="quarto-category-count">(2)</span></div><div class="category" data-category="c29pbCUyMHNjaWVuY2U=">soil science <span class="quarto-category-count">(8)</span></div><div class="category" data-category="c3BlY3Ryb3Njb3B5">spectroscopy <span class="quarto-category-count">(2)</span></div><div class="category" data-category="c3VzdGFpbmFibGUlMjBkZXZlbG9wbWVudA==">sustainable development <span class="quarto-category-count">(1)</span></div><div class="category" data-category="dGVhY2hpbmc=">teaching <span class="quarto-category-count">(1)</span></div></div></div>
+<!-- main -->
+<main class="content quarto-banner-title-block column-page-left" id="quarto-document-content" tabindex="-1">
+
+
+
+
+
+
+
+
+
+<div class="quarto-listing quarto-listing-container-grid" id="listing-listing">
+<div class="list grid quarto-listing-cols-3">
+<div class="g-col-1" data-index="0" data-categories="c29pbCUyMHNjaWVuY2UlMkN0ZWFjaGluZyUyQ2xhbmRzY2FwZSUyMHNjaWVuY2UlMkNJbmRpZ2Vub3VzJTIwa25vd2xlZGdlJTJDQUk=" data-listing-date-sort="1795968000000" data-listing-file-modified-sort="1796311363916" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="6" data-listing-word-count-sort="1184">
+<a href="./posts/2026-11-30-teaching-soil/index.html" class="quarto-grid-link no-external-icon">
+<div class="quarto-grid-item card h-100 card-left">
+<p class="card-img-top">
+<img loading="lazy" src="./images/soil_is_life_c_rvr.png" class="thumbnail-image card-img" style="height: 150px;">
+</p>
+<div class="card-body post-contents">
+<h5 class="no-anchor card-title listing-title">
+Teaching soil when answers are easy to find
+</h5>
+<div class="card-subtitle listing-subtitle">
+Soil research can teach students to judge evidence.
+</div>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('c29pbCUyMHNjaWVuY2U='); return false;">soil science</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('dGVhY2hpbmc='); return false;">teaching</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('bGFuZHNjYXBlJTIwc2NpZW5jZQ=='); return false;">landscape science</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('SW5kaWdlbm91cyUyMGtub3dsZWRnZQ=='); return false;">Indigenous knowledge</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('QUk='); return false;">AI</div>
+
+</div>
+<div class="card-attribution card-text-small end">
+<div class="listing-date">
+30 November 2026
+</div>
+</div>
+</div>
+</div></a>
+</div>
+<div class="g-col-1" data-index="1" data-categories="c29pbCUyMHNjaWVuY2UlMkNzb2lsJTIwY2FyYm9uJTJDc2FuZHklMjBzb2lscyUyQ2NsYXklMjBhbWVuZG1lbnQlMkNtaW5lcmFsb2d5JTJDUGhEJTIwcmVzZWFyY2g=" data-listing-date-sort="1783958400000" data-listing-file-modified-sort="1796311363916" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="6" data-listing-word-count-sort="1014">
+<a href="./posts/2026-07-14-sandyclay/index.html" class="quarto-grid-link no-external-icon">
+<div class="quarto-grid-item card h-100 card-left">
+<p class="card-img-top">
+<img loading="lazy" src="./images/wheatbelt_kaolin.png" class="thumbnail-image card-img" style="height: 150px;">
+</p>
+<div class="card-body post-contents">
+<h5 class="no-anchor card-title listing-title">
+Sand, clay and carbon: can a mine’s by-products help poor soils hold more?
+</h5>
+<div class="card-subtitle listing-subtitle">
+PhD work by Sadichhya Adhikari asks whether kaolin mining by-products can stabilise organic carbon in the sandy soils of the Western Australian Wheatbelt.
+</div>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('c29pbCUyMHNjaWVuY2U='); return false;">soil science</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('c29pbCUyMGNhcmJvbg=='); return false;">soil carbon</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('c2FuZHklMjBzb2lscw=='); return false;">sandy soils</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('Y2xheSUyMGFtZW5kbWVudA=='); return false;">clay amendment</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('bWluZXJhbG9neQ=='); return false;">mineralogy</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('UGhEJTIwcmVzZWFyY2g='); return false;">PhD research</div>
+
+</div>
+<div class="card-attribution card-text-small end">
+<div class="listing-date">
+14 July 2026
+</div>
+</div>
+</div>
+</div></a>
+</div>
+<div class="g-col-1" data-index="2" data-categories="c29pbCUyMHNjaWVuY2UlMkNzb2lsJTIwYmlvbG9neSUyQ3NvaWwlMjBoZWFsdGglMkNtaWNyb2Jpb21lJTJDZWNvc3lzdGVtJTIwbW9uaXRvcmluZw==" data-listing-date-sort="1779033600000" data-listing-file-modified-sort="1796311363916" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="6" data-listing-word-count-sort="1097">
+<a href="./posts/2026-05-18-bactfung/index.html" class="quarto-grid-link no-external-icon">
+<div class="quarto-grid-item card h-100 card-left">
+<p class="card-img-top">
+<img loading="lazy" src="./images/bact_fung.png" class="thumbnail-image card-img" style="height: 150px;">
+</p>
+<div class="card-body post-contents">
+<h5 class="no-anchor card-title listing-title">
+An underground census: what bacteria and fungi tell us about ecosystem health
+</h5>
+<div class="card-subtitle listing-subtitle">
+A new bacterial:fungal richness ratio offers a practical way to read the biological character of soils across Australia
+</div>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('c29pbCUyMHNjaWVuY2U='); return false;">soil science</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('c29pbCUyMGJpb2xvZ3k='); return false;">soil biology</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('c29pbCUyMGhlYWx0aA=='); return false;">soil health</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('bWljcm9iaW9tZQ=='); return false;">microbiome</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('ZWNvc3lzdGVtJTIwbW9uaXRvcmluZw=='); return false;">ecosystem monitoring</div>
+
+</div>
+<div class="card-attribution card-text-small end">
+<div class="listing-date">
+18 May 2026
+</div>
+</div>
+</div>
+</div></a>
+</div>
+<div class="g-col-1" data-index="3" data-categories="c29pbCUyMHNjaWVuY2UlMkNzb2lsJTIwY2FyYm9uJTJDY2FyYm9uJTIwc2F0dXJhdGlvbiUyQ3NwZWN0cm9zY29weSUyQ21hY2hpbmUlMjBsZWFybmluZw==" data-listing-date-sort="1778601600000" data-listing-file-modified-sort="1796311363916" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="5" data-listing-word-count-sort="970">
+<a href="./posts/2026-05-13-csat/index.html" class="quarto-grid-link no-external-icon">
+<div class="quarto-grid-item card h-100 card-left">
+<p class="card-img-top">
+<img loading="lazy" src="./images/cdef_three_maps.png" class="thumbnail-image card-img" style="height: 150px;">
+</p>
+<div class="card-body post-contents">
+<h5 class="no-anchor card-title listing-title">
+The missing number: how much more carbon can soils hold?
+</h5>
+<div class="card-subtitle listing-subtitle">
+…and how quickly can we measure it? Prompted by a new paper by Hu and Viscarra Rossel (2026) in <em>SOIL</em>.
+</div>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('c29pbCUyMHNjaWVuY2U='); return false;">soil science</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('c29pbCUyMGNhcmJvbg=='); return false;">soil carbon</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('Y2FyYm9uJTIwc2F0dXJhdGlvbg=='); return false;">carbon saturation</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('c3BlY3Ryb3Njb3B5'); return false;">spectroscopy</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('bWFjaGluZSUyMGxlYXJuaW5n'); return false;">machine learning</div>
+
+</div>
+<div class="card-attribution card-text-small end">
+<div class="listing-date">
+13 May 2026
+</div>
+</div>
+</div>
+</div></a>
+</div>
+<div class="g-col-1" data-index="4" data-categories="c29pbCUyMHNjaWVuY2UlMkNzb2lsJTIwY2FyYm9uJTJDYmlvZ2VvY2hlbWljYWwlMjBtb2RlbGxpbmclMkNzb2lsJTIwY2FyYm9uJTIwbW9kZWxsaW5n" data-listing-date-sort="1776182400000" data-listing-file-modified-sort="1796311363915" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="7" data-listing-word-count-sort="1391">
+<a href="./posts/2026-04-15-carbonmodelling/index.html" class="quarto-grid-link no-external-icon">
+<div class="quarto-grid-item card h-100 card-left">
+<p class="card-img-top">
+<img loading="lazy" src="./images/AI_generated_soilcarbonmodelling.png" class="thumbnail-image card-img" style="height: 150px;">
+</p>
+<div class="card-body post-contents">
+<h5 class="no-anchor card-title listing-title">
+Soil carbon models, process realism, and AI
+</h5>
+<div class="card-subtitle listing-subtitle">
+A commentary prompted by a new paper by Zhang and Viscarra Rossel (2026) in <em>Geoderma</em>
+</div>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('c29pbCUyMHNjaWVuY2U='); return false;">soil science</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('c29pbCUyMGNhcmJvbg=='); return false;">soil carbon</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('YmlvZ2VvY2hlbWljYWwlMjBtb2RlbGxpbmc='); return false;">biogeochemical modelling</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('c29pbCUyMGNhcmJvbiUyMG1vZGVsbGluZw=='); return false;">soil carbon modelling</div>
+
+</div>
+<div class="card-attribution card-text-small end">
+<div class="listing-date">
+15 April 2026
+</div>
+</div>
+</div>
+</div></a>
+</div>
+<div class="g-col-1" data-index="5" data-categories="c29pbCUyMHNjaWVuY2UlMkNzZW5zaW5nJTJDTElCUyUyQ3NwZWN0cm9zY29weQ==" data-listing-date-sort="1775059200000" data-listing-file-modified-sort="1796311363915" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="9" data-listing-word-count-sort="1691">
+<a href="./posts/2026-04-02-libs/index.html" class="quarto-grid-link no-external-icon">
+<div class="quarto-grid-item card h-100 card-left">
+<p class="card-img-top">
+<img loading="lazy" src="./images/soil_sensing.png" class="thumbnail-image card-img" style="height: 150px;">
+</p>
+<div class="card-body post-contents">
+<h5 class="no-anchor card-title listing-title">
+Why soil sensing needs more than spectroscopy
+</h5>
+<div class="card-subtitle listing-subtitle">
+On the occasion of a new paper by Hu et al.&nbsp;(2026) in the <em>European Journal of Soil Science</em>
+</div>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('c29pbCUyMHNjaWVuY2U='); return false;">soil science</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('c2Vuc2luZw=='); return false;">sensing</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('TElCUw=='); return false;">LIBS</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('c3BlY3Ryb3Njb3B5'); return false;">spectroscopy</div>
+
+</div>
+<div class="card-attribution card-text-small end">
+<div class="listing-date">
+2 April 2026
+</div>
+</div>
+</div>
+</div></a>
+</div>
+<div class="g-col-1" data-index="6" data-categories="c29pbCUyMHNjaWVuY2UlMkNzb2lsJTIwaGVhbHRoJTJDc3VzdGFpbmFibGUlMjBkZXZlbG9wbWVudCUyQ1NER3M=" data-listing-date-sort="1773590400000" data-listing-file-modified-sort="1796311363915" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="537">
+<a href="./posts/2026-03-16-soilhealthpaper/index.html" class="quarto-grid-link no-external-icon">
+<div class="quarto-grid-item card h-100 card-left">
+<p class="card-img-top">
+<img loading="lazy" src="./images/soil_health2.jpg" class="thumbnail-image card-img" style="height: 150px;">
+</p>
+<div class="card-body post-contents">
+<h5 class="no-anchor card-title listing-title">
+From slogan to system: a sensing‑enabled view of soil health
+</h5>
+<div class="card-subtitle listing-subtitle">
+A paper by Hu et al.&nbsp;(2026) in <em>SOIL</em>
+</div>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('c29pbCUyMHNjaWVuY2U='); return false;">soil science</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('c29pbCUyMGhlYWx0aA=='); return false;">soil health</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('c3VzdGFpbmFibGUlMjBkZXZlbG9wbWVudA=='); return false;">sustainable development</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('U0RHcw=='); return false;">SDGs</div>
+
+</div>
+<div class="card-attribution card-text-small end">
+<div class="listing-date">
+16 March 2026
+</div>
+</div>
+</div>
+</div></a>
+</div>
+<div class="g-col-1" data-index="7" data-categories="c29pbCUyMHNjaWVuY2UlMkNsYW5kc2NhcGUlMjBzY2llbmNlJTJDZ2Vvc3BhdGlhbCUyMHNjaWVuY2UlMkNoeWRyb2xvZ3klMkNJbmRpZ2Vub3VzJTIwa25vd2xlZGdlJTJDU0RHcw==" data-listing-date-sort="1770912000000" data-listing-file-modified-sort="1796311698679" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="523">
+<a href="./posts/2026-02-13-lsse_unit/index.html" class="quarto-grid-link no-external-icon">
+<div class="quarto-grid-item card h-100 card-left">
+<p class="card-img-top">
+<img loading="lazy" src="./images/jarrah.png" class="thumbnail-image card-img" style="height: 150px;">
+</p>
+<div class="card-body post-contents">
+<h5 class="no-anchor card-title listing-title">
+Landscapes, soils, and the stories they tell
+</h5>
+<div class="card-subtitle listing-subtitle">
+ENST2007: Landscapes, Soils and Surface Environments
+</div>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('c29pbCUyMHNjaWVuY2U='); return false;">soil science</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('bGFuZHNjYXBlJTIwc2NpZW5jZQ=='); return false;">landscape science</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('Z2Vvc3BhdGlhbCUyMHNjaWVuY2U='); return false;">geospatial science</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('aHlkcm9sb2d5'); return false;">hydrology</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('SW5kaWdlbm91cyUyMGtub3dsZWRnZQ=='); return false;">Indigenous knowledge</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('U0RHcw=='); return false;">SDGs</div>
+
+</div>
+<div class="card-attribution card-text-small end">
+<div class="listing-date">
+13 February 2026
+</div>
+</div>
+</div>
+</div></a>
+</div>
+</div>
+<div class="listing-no-matching d-none">No matching items</div>
+</div></main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp("https:\/\/slsl-curtin\.github\.io\/");
+      const newWindowLabel = "(opens in a new tab)";
+      const newWindowNoteId = "quarto-ext-newwindow-label";
+      // Links reference one hidden label through aria-describedby, so the
+      // announcement never changes their accessible name.
+      var describeNewWindow = (link) => {
+        if (!window.document.getElementById(newWindowNoteId)) {
+          var newWindowNote = window.document.createElement("span");
+          newWindowNote.id = newWindowNoteId;
+          newWindowNote.hidden = true;
+          newWindowNote.textContent = newWindowLabel;
+          window.document.body.appendChild(newWindowNote);
+        }
+        var describedBy = (link.getAttribute("aria-describedby") || "").split(/\s+/).filter(Boolean);
+        if (!describedBy.includes(newWindowNoteId)) {
+          describedBy.push(newWindowNoteId);
+          link.setAttribute("aria-describedby", describedBy.join(" "));
+        }
+      }
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+            // target, if specified
+            link.setAttribute("target", "_blank");
+            if (link.getAttribute("rel") === null) {
+              link.setAttribute("rel", "noopener");
+            }
+            describeNewWindow(link);
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
+  </script>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+      &nbsp;
+    </div>   
+    <div class="nav-footer-center">
+<div class="site-footer">
+<div class="footer-grid">
+<div class="footer-col">
+<p><span class="footer-name">Soil &amp; Landscape Science Laboratory</span></p>
+<p>Curtin University<br>
+Perth, Western Australia</p>
+<p><img src="./images/site/curtin.png" class="footer-logo img-fluid" alt="Curtin University"></p>
+</div>
+<div class="footer-col">
+<p><span class="footer-label">Contact</span></p>
+<p>Prof.&nbsp;Raphael Viscarra Rossel<br>
+<a href="mailto:r.viscarra-rossel@curtin.edu.au" class="footer-mail">r.viscarra-rossel@curtin.edu.au</a><br>
++61 8 9266 1154</p>
+</div>
+<div class="footer-col">
+<p><span class="footer-label">Explore</span></p>
+<p><a href="./research/index.html">Research</a><br>
+<a href="./people.html">People</a><br>
+<a href="./publications.html">Publications</a><br>
+<a href="./maps/index.html">Maps</a><br>
+<a href="./tools.html">Tools and maps</a><br>
+<a href="./facilities.html">Facilities</a></p>
+</div>
+<div class="footer-col">
+<p><span class="footer-label">Follow</span></p>
+<p><a href="https://bsky.app/profile/slsl-curtinuni.bsky.social">Bluesky <span class="citation" data-cites="slsl-curtinuni">@slsl-curtinuni</span></a><br>
+<a href="./blog.html">Blog</a><br>
+<a href="https://ravr19.github.io/lsse_teaching/">Teaching materials</a></p>
+</div>
+</div>
+<div class="footer-legal">
+<p>© 2026 Soil &amp; Landscape Science Laboratory, Curtin University</p>
+</div>
+</div>
+</div>
+    <div class="nav-footer-right">
+      &nbsp;
+    </div>
+  </div>
+</footer>
+
+
+
+
+<script src="site_libs/quarto-html/zenscroll-min.js"></script>
+</body></html>

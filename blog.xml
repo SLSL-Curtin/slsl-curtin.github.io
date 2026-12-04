@@ -1,0 +1,447 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss  xmlns:atom="http://www.w3.org/2005/Atom" 
+      xmlns:media="http://search.yahoo.com/mrss/" 
+      xmlns:content="http://purl.org/rss/1.0/modules/content/" 
+      xmlns:dc="http://purl.org/dc/elements/1.1/" 
+      version="2.0">
+<channel>
+<title>Soil &amp; Landscape Science Laboratory</title>
+<link>https://slsl-curtin.github.io/blog.html</link>
+<atom:link href="https://slsl-curtin.github.io/blog.xml" rel="self" type="application/rss+xml"/>
+<description>Soil science, sensing and modelling at Curtin University, Perth, Western Australia.</description>
+<generator>quarto-1.11.9</generator>
+<lastBuildDate>Sun, 29 Nov 2026 16:00:00 GMT</lastBuildDate>
+<item>
+  <title>Teaching soil when answers are easy to find</title>
+  <dc:creator>RAVR, SLSL</dc:creator>
+  <link>https://slsl-curtin.github.io/posts/2026-11-30-teaching-soil/</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<p>An explanation of soil carbon is easy to find. Deciding whether a measured increase can be attributed to land management is harder. Students need to understand both the measurements and the processes that could explain the change.</p>
+<p>AI adds to the explanations already available in textbooks and online. It also makes it easier to produce an answer without understanding it. Soil teaching should give students repeated practice in explaining their reasoning, with feedback that helps them correct mistakes.</p>
+<section id="what-should-a-graduate-be-able-to-judge" class="level2">
+<h2 class="anchored" data-anchor-id="what-should-a-graduate-be-able-to-judge">What should a graduate be able to judge?</h2>
+<p>A student assessing a drainage recommendation needs to understand water movement through a profile. Asking them to think critically is little help if they lack that knowledge.</p>
+<p><a href="https://educational-innovation.sydney.edu.au/teaching@sydney/what-should-distinguish-a-graduate-in-the-age-of-ai/">Adam Bridgeman and Mary Wright</a> argue that disciplinary expertise remains necessary for evaluating evidence when using AI. In soil science, students must check whether an explanation applies to the soil they are studying. An account of carbon stabilisation, for example, may assume a different mineralogy.</p>
+<p>Lectures and field classes explain and show soil processes. Models let students explore how those processes respond to changing conditions. Yet <a href="https://doi.org/10.1111/ejss.70112">Villa and colleagues’ European survey</a> found that computing and modelling were absent or a small component at 96% of responding BSc institutions. The survey was published in 2025, using responses collected in 2020–2021.</p>
+</section>
+<section id="soil-policy-depends-on-judging-change" class="level2">
+<h2 class="anchored" data-anchor-id="soil-policy-depends-on-judging-change">Soil policy depends on judging change</h2>
+<div class="soil-teaching-illustrated">
+<div class="soil-teaching-inset">
+<p><img src="https://slsl-curtin.github.io/images/soil_is_life_c_rvr.png" class="img-fluid" alt="A plant rooted in a globe of soil, linking soil to ecosystem health, water storage, biodiversity, carbon storage, fertility, cultural heritage and food security, with related Sustainable Development Goals below."></p>
+</div>
+<p>The <a href="https://www.agriculture.gov.au/agriculture-land/farm-food-drought/natural-resources/soils/national-soil-action-plan">National Soil Action Plan 2023–2028</a> prioritises measurement, monitoring, mapping and reporting of soil condition. It also identifies workforce capability as a priority. The <a href="https://minister.agriculture.gov.au/watt/media-releases/albanese-government-delivers-national-soil-action-plan-funding">2024 funding announcement</a> included graduate training in soil investigation and survey in the Northern Territory.</p>
+<p>Under the soil carbon method of the <a href="https://www.dcceew.gov.au/climate-change/emissions-reduction/accu-scheme">Australian Carbon Credit Unit Scheme</a>, projects earn credits for measured increases in soil carbon above a baseline, so sampling errors affect the credits issued. Graduates working in soil monitoring will have to judge whether a reported change reflects the soil or the sampling, and what caused it.</p>
+<p>Students could practise with two surveys suggesting that soil carbon has increased. They would first check whether the sampling could explain the change. Sampling depths and bulk densities must allow comparison on an equivalent soil mass basis. Different locations or laboratory methods could also produce an apparent increase. So could samples that represent different areas in the two surveys.</p>
+<p>If the increase holds, students would examine what could explain it. Increased plant inputs or slower decomposition could contribute, with nitrogen availability affecting either process. Erosion and deposition could move carbon from one part of the landscape to another. What evidence would distinguish these explanations, and would it justify attributing the increase to management?</p>
+<section id="make-the-research-connection-explicit" class="level2">
+<h2 class="anchored" data-anchor-id="make-the-research-connection-explicit">Make the research connection explicit</h2>
+<p>In his <a href="https://educational-innovation.sydney.edu.au/teaching@sydney/unravelling-the-teaching-research-nexus/">discussion of the teaching–research relationship</a>, Bridgeman reviews the weak average association between research productivity and measures of teaching. He argues for students’ active participation in inquiry. Teachers need to turn research questions into tasks that students can investigate with the knowledge and time available.</p>
+<p>Our <a href="../../posts/2026-07-14-sandyclay/index.html">July post on clay additions to sandy soils</a> raises a question for students. The clay bound carbon in the laboratory, but there was no clear field benefit yet. Why might carbon binding fail to produce a detectable increase in field stocks?</p>
+<p>The <a href="https://ravr19.github.io/lsse_teaching/apps/one_pool_c_model_app.html">one-pool carbon app I developed for teaching</a> lets students explore how inputs and decomposition affect the time needed for carbon stocks to change. They can vary each parameter and examine the resulting carbon trajectory. The model assumes a single carbon pool, with constant inputs and a constant decomposition rate coefficient during each simulation. Students could ask what those simplifications omit from the clay experiment and which field measurements would test their explanation.</p>
+</section>
+<section id="design-teaching-around-soil-reasoning" class="level2">
+<h2 class="anchored" data-anchor-id="design-teaching-around-soil-reasoning">Design teaching around soil reasoning</h2>
+<p><a href="https://doi.org/10.5194/soil-12-1241-2026">Our new paper in <em>SOIL</em></a>, with Lewis Walden and Andrea Bravo-Escobar, asks how to build process-based reasoning into a unit’s design. Students must connect processes they might otherwise study separately. A change in water availability, for example, affects carbon storage through its effects on vegetation and decomposition. In Curtin’s <em>Landscapes, Soils and Surface Environments</em>, we use these relationships to organise the questions students investigate.</p>
+<p>With the <a href="https://ravr19.github.io/lsse_teaching/">teaching apps</a>, students predict a response and explain their expectation before changing a model input. A result that differs from their prediction gives them a reason to reconsider their explanation. They can inspect the equations to check how the model produced it. Agreement also deserves scrutiny, since a simulated response depends on assumptions that may not hold in the field.</p>
+<p>Comparing the Darling Scarp with the Swan Coastal Plain throughout the unit lets students test those explanations in two contrasting landscapes. An explanation that seems plausible for one landscape may need revising for the other. Students can apply the same test to an AI-generated answer, checking its account of soil processes against local conditions.</p>
+<p>Learning about soil on Whadjuk Noongar Country requires attention to custodianship and responsibilities that a biophysical model cannot represent. Publicly shared Indigenous-led resources introduce students to knowledge with distinct authority and conditions of use. Students must respect those conditions when making recommendations, without assuming authority to speak for knowledge holders.</p>
+</section>
+</div>
+<p>In a written brief and an oral examination, students justify recommendations to non-specialists. AI can assist preparation, but students must answer questions themselves. An examiner can change an assumption and ask whether their advice still holds.</p>
+<p>Students should rehearse this format. A <a href="https://educational-innovation.sydney.edu.au/teaching@sydney/interactive-oral-assessment-in-practice/">2025 account of interactive oral assessment at Sydney</a> describes preparation for students and assessors, including rehearsal with assessment criteria. Those criteria should distinguish scientific reasoning from verbal speed or presentation polish.</p>
+<p>Our paper sets out the teaching design. Whether it improves learning remains to be tested through the planned evaluation.</p>
+</section>
+<section id="support-research-within-teaching-roles" class="level2">
+<h2 class="anchored" data-anchor-id="support-research-within-teaching-roles">Support research within teaching roles</h2>
+<p>AI gives universities reason to reconsider the separation of teaching and research roles. When students can obtain explanations on demand, lecturers need to offer more than content delivery. Universities encourage teaching staff to pursue research, but heavy workloads leave little time for it. Research needs protected time within workload allocations, with opportunities to involve students in that work.</p>
+<p>Universities should also recruit staff who can develop research questions and help students investigate them. Fluency at the lectern is insufficient. Selection panels could ask how candidates would use their research to teach, including how they would respond to a student’s incomplete or mistaken explanation.</p>
+<p>Preparing suitable datasets and giving individual feedback also take staff time. Field classes need access and supervision. Oral examinations need scheduled time with each student.</p>
+<p>In <a href="https://ministers.education.gov.au/clare/legislation-passes-parliament-help-more-australians-go-uni">October 2026, Parliament passed legislation</a> for managed growth and needs-based university funding under the Universities Accord reforms. As access expands, students could investigate soil questions in undergraduate coursework, before any honours project.</p>
+<p>A graduate should be able to explain what a soil measurement supports and which processes could account for it. They should understand how those processes interact with vegetation, water and other parts of the ecosystem. That understanding lets them judge what remains uncertain and what to do next.</p>
+</section>
+<section id="references" class="level2">
+<h2 class="anchored" data-anchor-id="references">References</h2>
+<p>Villa, A., Fahlbeck, E. &amp; Barron, J. (2025). Assessment of soil science in European higher education to meet growing soil awareness needs. <em>European Journal of Soil Science</em>, 76, e70112. <a href="https://doi.org/10.1111/ejss.70112">https://doi.org/10.1111/ejss.70112</a></p>
+<p>Viscarra Rossel, R.A., Walden, L. &amp; Bravo-Escobar, A. (2026). Teaching soil as a system: interactivity, place, plural knowledge, and AI. <em>SOIL</em>, 12, 1241–1248. <a href="https://doi.org/10.5194/soil-12-1241-2026">https://doi.org/10.5194/soil-12-1241-2026</a></p>
+
+
+</section>
+
+ ]]></description>
+  <category>soil science</category>
+  <category>teaching</category>
+  <category>landscape science</category>
+  <category>Indigenous knowledge</category>
+  <category>AI</category>
+  <guid>https://slsl-curtin.github.io/posts/2026-11-30-teaching-soil/</guid>
+  <pubDate>Sun, 29 Nov 2026 16:00:00 GMT</pubDate>
+  <media:content url="https://slsl-curtin.github.io/images/soil_is_life_c_rvr.png" medium="image" type="image/png" height="155" width="144"/>
+</item>
+<item>
+  <title>Sand, clay and carbon: can a mine’s by-products help poor soils hold more?</title>
+  <dc:creator>RAVR, SA, SLSL</dc:creator>
+  <link>https://slsl-curtin.github.io/posts/2026-07-14-sandyclay/</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<section id="poor-soils-and-an-old-idea" class="level2">
+<h2 class="anchored" data-anchor-id="poor-soils-and-an-old-idea">Poor soils, and an old idea</h2>
+<p>Much of the Western Australian Wheatbelt sits on deep sandy soils. Sand drains fast and holds little. It struggles to keep clay, organic matter, nutrients and water in the root zone. For carbon, that is a problem. Organic matter added to sand tends to leave again, through leaching, erosion and microbial respiration, rather than staying in the ground.</p>
+<p>One old idea is to add clay. Farmers in the region already clay their sandy paddocks to lift productivity and organic matter. Clay gives carbon something to hold onto. Mineral surfaces bind organic molecules and slow their breakdown. In principle, more clay could mean more stable soil carbon, and a step towards lower-emissions farming. In practice, good clay is not always close by, and moving it is expensive.</p>
+</section>
+<section id="waste-as-a-resource" class="level2">
+<h2 class="anchored" data-anchor-id="waste-as-a-resource">Waste as a resource</h2>
+<p>This is where a mine becomes interesting. <a href="https://wakaolin.com.au">WA Kaolin Ltd</a>, near East Wickepin in the Wheatbelt, mines kaolin, a soft white clay used in pottery, paper and paint. Only the finest fraction becomes product. The by-products, including the overburden and a coarser clay-rich fraction from ore processing (“Kaosil”), are stockpiled on site and left unused.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://slsl-curtin.github.io/images/wheatbelt_kaolin.png" class="img-fluid figure-img" style="width:100.0%"></p>
+<figcaption>A sandy paddock in the Western Australian Wheatbelt near East Wickepin, with a WA Kaolin stockpile on the horizon at right. The clay the soil needs sits within sight of it.</figcaption>
+</figure>
+</div>
+<p>Those by-products contain clay. They sit in a landscape full of sandy soils that need clay. The question that drives Sadichhya’s PhD, in our lab, is simple to state. Can these leftover minerals stabilise organic carbon and improve the condition of nearby sandy soils? If they can, a mine’s waste could help poor soils hold more carbon and farm better.</p>
+<p>The work follows the carbon from the mineral surface to the paddock, in four steps. Characterise the by-products. Measure how they bind carbon. Test them in soil with living microbes. Then try them in the field.</p>
+</section>
+<section id="what-is-in-the-by-products" class="level2">
+<h2 class="anchored" data-anchor-id="what-is-in-the-by-products">What is in the by-products</h2>
+<p>The first step was to find out what the by-products actually are. Sadichhya used several methods that see the minerals in different ways: infrared spectroscopy and X-ray diffraction for the dominant minerals, mineral mapping via SEM-EDS based techniques for minor phase identification, and X-ray fluorescence for mineral quantification.</p>
+<p>The by-products are mixtures, not pure clay. Kaolinite makes up roughly half to two-thirds of them, with the rest mostly quartz sand and a little mica. The by-products have a modest surface area, around 9 to 10 m<img src="https://latex.codecogs.com/png.latex?%5E2"> g<img src="https://latex.codecogs.com/png.latex?%5E%7B-1%7D">, and its capacity to hold exchangeable nutrients is low. In Kaosil, the kaolinite is also disordered. This matters. Not all clay is equal, and even small differences in mineralogy can change how much carbon a clay will hold.</p>
+</section>
+<section id="how-tightly-does-the-clay-hold-carbon" class="level2">
+<h2 class="anchored" data-anchor-id="how-tightly-does-the-clay-hold-carbon">How tightly does the clay hold carbon?</h2>
+<p>The second step tested binding directly. Sadichhya mixed the fine clay fractions of the by-products with two kinds of organic carbon, a humic acid and a dissolved organic carbon, then measured how much the clay took up and how much it let go.</p>
+<p>The by-products adsorbed a substantial amount of carbon offered to them, and held on. When the clay was then flushed, at most about a tenth of the bound carbon came back off. How much was taken up depended on the chemistry of the carbon, and, more subtly, on the mineral. The overburden may perform better under more acidic conditions. The message is that these by-products can grab organic carbon and keep it, at least under laboratory conditions.</p>
+</section>
+<section id="from-laboratory-to-soil" class="level2">
+<h2 class="anchored" data-anchor-id="from-laboratory-to-soil">From laboratory to soil</h2>
+<p>Laboratory condition is not soil condition. Real soil is alive, and microbes eat carbon. The third step put clay, carbon and soil together and watched the microbes breathe, measuring the carbon dioxide they released over 90 days.</p>
+<p>To see the association itself, Sadichhya used surface mass spectrometry to map where carbon sat relative to the clay, down to the micrometre scale. Organic carbon and clay were found together, on the same surfaces. Adding clay also shifted the soil’s texture, its pH and its microbial community. At the small scale, the organo-mineral association that theory predicts is really there, and observable.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://slsl-curtin.github.io/images/clay_om_sa.png" class="img-fluid figure-img" style="width:100.0%"></p>
+<figcaption>Organic carbon and clay at the micrometre scale. Sadichhya presenting her PhD research findings. Left: electron microscopy and elemental maps (Si, Al, O) of a by-product particle, showing organic matter held on clay surfaces (scale bar 10 µm). Right: surface mass spectrometry (ToF-SIMS), where clustering of the spectra separates the surface into clay (Al<img src="https://latex.codecogs.com/png.latex?%5E+">, SiOH<img src="https://latex.codecogs.com/png.latex?%5E+">), organic (phenol, choline, carbohydrate) and potassium (K<img src="https://latex.codecogs.com/png.latex?%5E+">) regions. Clay and organic carbon sit on the same surfaces.</figcaption>
+</figure>
+</div>
+</section>
+<section id="the-paddock-is-harder" class="level2">
+<h2 class="anchored" data-anchor-id="the-paddock-is-harder">The paddock is harder</h2>
+<p>The fourth step is the field. Since 2024, Sadichhya has applied the Kaosil and overburden by-products to sandy paddocks at two sites, at 100 and 250 t ha<img src="https://latex.codecogs.com/png.latex?%5E%7B-1%7D">, and grown pastures and barley over them. She measured moisture, soil respiration, plant biomass and soil carbon amongst other properties.</p>
+<p>So far, the field tells a more sober story. There are some trends, but no clear benefit of the clay amendment yet. The micrometre-scale association that shows up in the laboratory has not yet translated into more carbon at the scale of the paddock.</p>
+</section>
+<section id="why-this-matters" class="level2">
+<h2 class="anchored" data-anchor-id="why-this-matters">Why this matters</h2>
+<p>Soil carbon changes slowly. A few seasons is a short time to move a number that reflects decades of inputs and losses. The building blocks are in place. There is enough clay in the by-products, it adsorbs carbon and holds it, and the association forms in soil. Whether that adds up to more stable carbon in the paddock is a question only time and continued measurement can answer.</p>
+<p>The value of the work is that it tests every step, from the mineral surface to the field, rather than stopping at the promising laboratory result. It also joins two problems that are usually kept apart: a mine with clay-rich waste it cannot sell, and farmland with sandy soil that cannot hold carbon. If the field eventually follows the laboratory, even a little, the leftovers of one industry could help another store carbon and farm better. That is worth the patience.</p>
+</section>
+<section id="acknowledgements" class="level2">
+<h2 class="anchored" data-anchor-id="acknowledgements">Acknowledgements</h2>
+<p>We thank WA Kaolin Ltd for funding Sadichhya Adhikari’s PhD research and for providing the by-products. We also thank Callan Sims for access to the field sites and for spreading and incorporating the by-products in the soil.</p>
+
+
+</section>
+
+ ]]></description>
+  <category>soil science</category>
+  <category>soil carbon</category>
+  <category>sandy soils</category>
+  <category>clay amendment</category>
+  <category>mineralogy</category>
+  <category>PhD research</category>
+  <guid>https://slsl-curtin.github.io/posts/2026-07-14-sandyclay/</guid>
+  <pubDate>Mon, 13 Jul 2026 16:00:00 GMT</pubDate>
+  <media:content url="https://slsl-curtin.github.io/images/wheatbelt_kaolin.png" medium="image" type="image/png" height="55" width="144"/>
+</item>
+<item>
+  <title>An underground census: what bacteria and fungi tell us about ecosystem health</title>
+  <dc:creator>RAVR, SLSL</dc:creator>
+  <link>https://slsl-curtin.github.io/posts/2026-05-18-bactfung/</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<p>Most of what keeps an ecosystem working happens out of sight. Beneath every grassland, forest, farm and desert shrubland is a living community of bacteria, fungi and other organisms that decompose organic matter, cycle nutrients, support plants and help regulate carbon and water. Soil health is therefore not only a question of chemistry or texture. It is also a question of life.</p>
+<p>The difficulty is that soil life is extraordinarily complex. DNA-based microbiome methods now let us identify thousands of microbial taxa in a soil sample, but that creates a practical challenge: how can this complexity be turned into information that helps us monitor, compare and manage ecosystems at broad scales?</p>
+<p>That is the motivation behind our new paper in <em>Communications Earth &amp; Environment</em>, <a href="https://www.nature.com/articles/s43247-026-03398-y">“Decoding bacterial and fungal richness with autoencoders yields a unified ratio indicating soil health and ecological susceptibility”</a>. We examined bacterial and fungal richness across Australian soils and asked whether their balance could provide an interpretable indicator of microbial community structure and ecological condition.</p>
+<p>The idea is simple, but useful. Bacterial richness tells us how many bacterial taxa are present. Fungal richness tells us the same for fungi. Their ratio, the bacterial-to-fungal richness ratio, does not measure everything about the soil microbiome. It does not replace measurements of biomass, abundance, function or specific microbial groups. But it does provide a broad signal of whether a soil microbial community is relatively more bacterial-rich or fungal-rich, and how that balance changes across climate, vegetation, soil and land-use gradients.</p>
+<p>At a continental scale, Australia’s soils are clearly not microbiologically uniform. Bacterial and fungal richness have different spatial patterns, and those patterns are not simply biological copies of familiar maps of rainfall, soil carbon, soil type or pH. Climate sets broad limits, but the final microbial patterns are shaped by many interacting factors: vegetation, terrain, mineralogy, nutrient status, organic carbon, water availability, pH and land use.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://slsl-curtin.github.io/images/bact_fung.png" class="img-fluid figure-img" style="width:100.0%"></p>
+<figcaption>Bacterial richness, fungal richness and the bacterial:fungal richness ratio across Australia. The maps show that microbial diversity has its own geography, rather than simply reproducing familiar environmental gradients.</figcaption>
+</figure>
+</div>
+<p>That distinction matters. If microbial richness simply followed rainfall or soil carbon, then existing environmental maps would already tell most of the story. They do not. The bacterial and fungal richness maps show a distinct biological geography, one that integrates many environmental controls into a picture of how soil communities are organised across Australia.</p>
+<p>The contrast between bacteria and fungi is especially important. In our analysis, bacterial richness was associated with a broad mix of terrain, soil texture, nutrient status and landscape complexity. Bacteria appear to persist across a wider range of conditions and respond to several forms of environmental heterogeneity. Fungal richness, by contrast, was more tightly linked to moisture, vegetation, organic carbon and habitat stability. Fungi tended to be richer in wetter, more vegetated and organic-rich environments, and poorer in more arid or intensively disturbed settings.</p>
+<p>This asymmetry gives the bacterial-to-fungal richness ratio its value. A high ratio points to relatively greater bacterial richness; a low ratio points to relatively greater fungal richness. Across Australia, high ratios are more common in arid and semi-arid environments, while lower ratios occur in cooler, wetter, more organic-rich and often more vegetated systems. The ratio therefore acts like a biological summary of ecological conditions, especially where water availability, organic inputs, nutrient balance and disturbance shape the soil community.</p>
+<p>It is useful to think of the ratio not as a diagnosis, but as a warning signal or ecological context indicator. By itself, it does not say whether a soil is healthy or unhealthy. But it can help identify where microbial communities have shifted towards one kind of structure or another, where ecosystems may be more susceptible to drying, nutrient imbalance or land-use pressure, and where more detailed biological or functional measurements may be needed.</p>
+<p>To move from these maps to the factors that help explain them, the modelling approach was also important. We combined DNA-based microbial data, mid-infrared soil spectroscopy, supervised deep autoencoders, explainable AI and structural equation modelling. In plain language, this allowed us to do three things: estimate microbial richness across many more soil samples, detect nonlinear environmental patterns that simpler models may miss, and then interpret which environmental controls mattered most.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://slsl-curtin.github.io/images/bact_fung_method.png" class="img-fluid figure-img" style="width:100.0%"></p>
+<figcaption>Modelling linking environmental features, a supervised autoencoder and structural equation modelling to bacterial richness, fungal richness and their ratio. The aim was prediction with interpretation, not prediction alone.</figcaption>
+</figure>
+</div>
+<p>The autoencoder was not used for prediction alone. It helped compress many environmental variables into simpler gradients, while explainable AI and structural equation modelling helped unpack how those gradients related to bacterial richness, fungal richness and their ratio. This matters because ecological systems rarely respond to one factor at a time. Moisture, carbon, nutrients, pH, terrain and vegetation interact, and those interactions can differ for bacteria and fungi.</p>
+<p>The paper also makes an important distinction. The bacterial-to-fungal richness ratio is not the same as the more familiar bacterial-to-fungal biomass ratio used in soil ecology. Biomass ratios describe the relative amount of bacterial and fungal material. Richness ratios describe the relative diversity of bacterial and fungal taxa. Both are useful, but they answer different questions. Biomass says more about quantity; richness says more about the variety of organisms present and the range of ecological strategies that may be available.</p>
+<p>That difference is why the richness ratio should be seen as complementary, not competing. A robust assessment of soil health will always need multiple lines of evidence: physical condition, chemistry, carbon, nutrients, water, vegetation, microbial biomass, microbial diversity and, where possible, direct measures of function. The value of the richness ratio is that it brings soil biodiversity into that toolkit in a way that is spatially explicit, scalable and relatively easy to communicate.</p>
+<p>There is still more to test. Richness is not function. A soil can contain many taxa without necessarily performing all ecological processes well, and a single ratio cannot capture the full complexity of a microbial community. The ratio should therefore be interpreted carefully, alongside other soil and ecosystem information.</p>
+<p>The bacterial-to-fungal richness ratio is promising because it does not claim to do everything. It offers one interpretable lens on a hidden part of ecosystems that is usually difficult to observe at scale. It helps translate soil biodiversity from an overwhelming list of DNA sequences into a map, a gradient and a conversation about ecological condition.</p>
+<p>For land managers, ecologists and policy makers, that matters. If we want to care for soils as living systems, we need ways to observe their biology, not only their chemistry. This work is a step towards that goal: a practical way to bring the underground life of soils into how we monitor, interpret and protect ecosystems.</p>
+
+
+
+ ]]></description>
+  <category>soil science</category>
+  <category>soil biology</category>
+  <category>soil health</category>
+  <category>microbiome</category>
+  <category>ecosystem monitoring</category>
+  <guid>https://slsl-curtin.github.io/posts/2026-05-18-bactfung/</guid>
+  <pubDate>Sun, 17 May 2026 16:00:00 GMT</pubDate>
+  <media:content url="https://slsl-curtin.github.io/images/bact_fung.png" medium="image" type="image/png" height="40" width="144"/>
+</item>
+<item>
+  <title>The missing number: how much more carbon can soils hold?</title>
+  <dc:creator>RAVR, SLSL</dc:creator>
+  <link>https://slsl-curtin.github.io/posts/2026-05-13-csat/</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<section id="soils-are-not-empty-carbon-buckets" class="level2">
+<h2 class="anchored" data-anchor-id="soils-are-not-empty-carbon-buckets">Soils are not empty carbon buckets</h2>
+<p>Soil carbon is often treated as if every soil is an empty bucket waiting to be filled. Add more plant residues, reduce disturbance, improve management, and the soil should keep storing more carbon. But soils have limits. Some still have room to stabilise more organic carbon, while others are already close to their mineral capacity. The real question is not only how much carbon is in the soil, but how much more it can realistically hold in the environment in which it occurs, and whether we can measure that quickly enough to guide decisions.</p>
+<p>This is an important shift in how we think about soil carbon. We often talk about soil organic carbon as a stock, or a total amount stored in the ground. That is useful, but it does not tell the whole story. Two soils can contain the same amount of carbon, but one may still have a lot of capacity to store more, while the other may already be close to its limit.</p>
+<p>The reason is that not all soil carbon is stored in the same way. Some organic matter is fresh and loose, such as plant fragments and residues, and it is easily decomposed. Some is more strongly protected because it becomes attached to fine mineral particles, such as clay and silt, where it can stay in the soil for longer. Another form is pyrogenic organic carbon that comes mainly from fires; it stays in the soil for a very long time, but we will not discuss it further here. For the mineral-associated organic carbon, the mineral surfaces that help protect this carbon are not unlimited. At some point, they begin to fill up.</p>
+</section>
+<section id="estimating-the-deficit" class="level2">
+<h2 class="anchored" data-anchor-id="estimating-the-deficit">Estimating the deficit</h2>
+<p>This is where the idea of carbon saturation becomes useful. Instead of only asking, “how much carbon is in this soil?”, we can also ask, “how much more carbon could this soil realistically stabilise?” The difference between the amount of carbon a soil currently holds and the amount it could potentially hold is called the carbon saturation deficit. Put simply, it is the remaining room for more stable soil carbon.</p>
+<p>Our earlier paper in <em>Global Change Biology</em> developed a robust way to estimate this for Australian soils. The method focused on mineral-associated organic carbon and the amount of fine soil material. Rather than using an average linear relationship between the mineral-associated organic carbon and the amount of fine soil material, like current models, it looked at the upper boundary of that relationship, the soils that were holding the most carbon for their amount of clay and silt. That upper boundary gives an estimate of what similar soils might be able to store under their current environments of climate, land use and management.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://slsl-curtin.github.io/images/cdef_three_maps.png" class="img-fluid figure-img" style="width:100.0%"></p>
+<figcaption>Mineral-associated organic carbon, the maximum potential and the soil organic carbon saturation deficit in Australian soils. Adapted from Viscarra Rossel et al.&nbsp;(2024).</figcaption>
+</figure>
+</div>
+<p>The study showed that Australian soils still have a large carbon saturation deficit. That does not mean all of this carbon will be stored. Soil carbon depends on climate, rainfall, vegetation, nutrients, land use and management. But the work helped make the question more realistic. It showed that the potential to store more carbon is not the same everywhere.</p>
+<p>This matters for farmers, land managers, carbon projects and students trying to understand climate solutions. Some soils may have a large opportunity to store more stable carbon if management improves. Other soils may already be closer to their mineral capacity, or under unfavourable environmental conditions, so expectations need to be more cautious. Carbon saturation does not make soil carbon less important. It helps us avoid treating every soil as if it behaves the same way.</p>
+</section>
+<section id="measuring-it-faster" class="level2">
+<h2 class="anchored" data-anchor-id="measuring-it-faster">Measuring it faster</h2>
+<p>The challenge is that measuring carbon saturation deficit is not simple. Traditional laboratory methods can be slow and expensive, especially if we want to measure many soils across large areas. That is where the new paper by <a href="https://doi.org/10.5194/soil-12-619-2026">Hu and Viscarra Rossel (2026)</a> in <em>SOIL</em> comes in.</p>
+<p>The new study asks whether we can estimate this missing number more quickly using mid-infrared spectroscopy. This technique works by shining infrared light on a soil sample and measuring how the soil absorbs that light. The result is a spectrum, which acts a bit like a fingerprint. It contains information about organic matter, minerals and texture.</p>
+<p>By combining these spectra with machine learning, the study showed that it is possible to estimate mineral-associated organic carbon and the carbon saturation deficit rapidly. Importantly, the work also used explainable machine learning, which helps show which parts of the spectrum were important for the prediction. That matters because we do not just want a model that gives an answer. We want to know whether the answer makes scientific sense.</p>
+<p>The important message is that soil carbon science is moving from simply measuring what is there to estimating what is possible. A carbon stock tells us where the soil is now. A carbon saturation deficit helps tell us how much room may still be left.</p>
+<p>For soil carbon management, that missing number could be very useful. It could help identify where efforts to increase soil carbon are more likely to succeed. It could help avoid unrealistic claims in places where soils are already close to their capacity. And it could make monitoring faster and more affordable.</p>
+<p>Soils are not empty carbon buckets. They are complex living and mineral systems, each with its own history, constraints and potential. Understanding those limits does not make soil carbon less exciting. It makes the science more honest, and the decisions more useful.</p>
+</section>
+<section id="references" class="level2">
+<h2 class="anchored" data-anchor-id="references">References</h2>
+<p>Hu, Y. &amp; Viscarra Rossel, R.A. (2026). <em>Estimating soil carbon sequestration potential with mid-IR spectroscopy and explainable machine learning</em>. SOIL, 12, 619–631. <a href="https://doi.org/10.5194/soil-12-619-2026">https://doi.org/10.5194/soil-12-619-2026</a></p>
+<p>Viscarra Rossel, R.A., Webster, R., Zhang, M., Shen, Z., Dixon, K., Wang, Y.-P. &amp; Walden, L. (2024). <em>How much organic carbon could the soil store? The carbon sequestration potential of Australian soil</em>. Global Change Biology, 30, e17053. <a href="https://doi.org/10.1111/gcb.17053">https://doi.org/10.1111/gcb.17053</a></p>
+
+
+</section>
+
+ ]]></description>
+  <category>soil science</category>
+  <category>soil carbon</category>
+  <category>carbon saturation</category>
+  <category>spectroscopy</category>
+  <category>machine learning</category>
+  <guid>https://slsl-curtin.github.io/posts/2026-05-13-csat/</guid>
+  <pubDate>Tue, 12 May 2026 16:00:00 GMT</pubDate>
+  <media:content url="https://slsl-curtin.github.io/images/cdef_three_maps.png" medium="image" type="image/png" height="41" width="144"/>
+</item>
+<item>
+  <title>Soil carbon models, process realism, and AI</title>
+  <dc:creator>RAVR, SLSL</dc:creator>
+  <link>https://slsl-curtin.github.io/posts/2026-04-15-carbonmodelling/</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<p>For many years, soil carbon models succeeded by remaining simple enough to work with limited data. They represented the soil system using a few conceptual pools that decayed at fixed rates (so-called first-order decay) and required only modest inputs, such as total organic carbon, clay content, and temperature. Much of the biology and chemistry was folded into a handful of effective parameters. This simplicity made models like CENTURY and Roth-C practical and influential, especially in large-scale land and Earth system modelling. However, it also meant that many important processes were represented only implicitly.</p>
+<p>That is now changing. A new generation of soil carbon and biogeochemical models seeks to represent the soil system more explicitly and in more measurable terms. Instead of treating decomposition and stabilisation as black-box processes with effective turnover rates, these models aim to represent microbial activity, mineral association, aggregation, sorption, saturation, and other mechanisms that help determine whether carbon is lost, recycled, or retained in soil. Models such as Millennial v2, MIMICS, and MEMS 2 are part of that shift.</p>
+<p>However, greater realism comes at a price. More realistic models require more information: better initialisation, better environmental forcing, more rigorous calibration, and better ways to test whether simulated pools correspond to those in real soils. In <a href="https://doi.org/10.1016/j.geoderma.2026.117811">our recent work</a> with Millennial v2 across the Australian rangelands, we found that even with a next-generation model, predictions remained uncertain and depended strongly on how the model was constrained.</p>
+<p>What we observed is not unique to Millennial v2 or to Australia. It reflects a broader pattern in biogeochemical modelling: process realism does not automatically produce predictive certainty. If anything, as models become more explicit, their uncertainties become more visible. Older models could function with sparse data partly because so many processes were folded into a few aggregated terms. Newer models expose more of the underlying structure, but in doing so they create much greater demands for observation and inference.</p>
+<p>This is why the current wave of technological change matters. Today, we have far richer streams of information than the modellers who built the first generation of soil carbon models could have imagined. Remote sensing can provide spatially explicit information on productivity, vegetation dynamics, land cover, and environmental forcing. Climate reanalysis products can improve estimates of soil moisture and temperature through time. Proximal sensing and new laboratory methods are making it increasingly feasible to measure soil physical, chemical, and biological properties at greater density and lower cost. Together, these technologies can help initialise models, constrain state variables, and test predictions against measurable aspects of the soil system.</p>
+<p>In our study, better environmental inputs and measurable carbon fractions were central to improving model performance. The model was strengthened by site-specific data, updated estimates of maximum sorption capacity, and a hierarchical parameter calibration that accounted for spatial heterogeneity. These improvements were specific to our setting, but the principle is general: the future of process-based soil carbon modelling lies not only in better equations, but in linking those equations much more tightly to observations.</p>
+<p>So, where does AI fit into this picture? In a recent commentary, <a href="https://doi.org/10.1016/j.ecolmodel.2024.110923">Alexandrov (2025)</a> asked whether neural networks could replace process-based models in ecological modelling and concluded that they would not, because process-based models provide conservation principles and causal structures that purely data-driven approaches often lack. That is likely to be true for soil biogeochemistry as well. AI is more likely to enable and surround process-based models than to replace them. Process-based models provide structure and interpretability; AI is especially useful when complexity becomes too large, nonlinear, or too data-rich to handle efficiently.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://slsl-curtin.github.io/images/AI_generated_soilcarbonmodelling.png" class="img-fluid figure-img" style="width:100.0%"></p>
+<figcaption><em>AI-generated image based on the themes of this article. It illustrates how AI can assemble and extrapolate scientific ideas, while reminding us that visual coherence is not the same as scientific explanation.</em></figcaption>
+</figure>
+</div>
+<p>AI can play at least four distinct roles here. <em>Emulation</em>. Machine-learning surrogates can approximate computationally intensive process models, making it feasible to explore uncertainty, compare scenarios, and embed process models within broader decision systems. <em>Inference</em>. AI can help estimate difficult parameters, recover hidden states, and connect sparse measurements to quantities that matter for modelling but are rarely observed directly. This is especially relevant for next-generation soil carbon models, where parameters govern microbial activity, sorption, aggregation, and environmental response. The challenge is often not running the model, but learning how its parameters vary across soils, climates, and ecosystems. <em>Diagnosis</em>. Explainable AI can show which predictors drive performance, where observations and simulations diverge, and which processes may be missing or misrepresented. In that sense, AI is not just a predictive tool; it can help us ask better scientific questions about why a model works in one setting and fails in another. <em>Data integration</em>. Environmental science increasingly depends on combining field measurements, laboratory data, sensor streams, reanalysis products, and satellite observations. AI methods are well suited to linking these sources, filling gaps, downscaling coarse information, and generating inputs that are more spatially and temporally relevant to the process model.</p>
+<p>One approach deserves closer attention, physics-informed neural networks, or more broadly process-informed neural networks (PINNs). Their appeal is that they do not treat data and equations as competing alternatives. Instead, they learn from data while still respecting known constraints, such as differential equations or conservation laws. For biogeochemical modelling, that makes them promising where we have at least a partial understanding of the governing processes but need a more flexible way to estimate hidden states, parameters, or corrections to imperfect model structure.</p>
+<p>But PINNs are not the whole answer. They are most useful when the underlying equations are already informative and the main challenge is combining them with data. Many environmental systems are more difficult than that. Soil and biogeochemical processes are multiscale, heterogeneous, and still only partly understood. When scientific uncertainty stems from missing mechanisms or incomplete theory, no neural architecture can simply conjure that understanding into existence. As Alexandrov (2025) argues, a neural network may fit closely within its training range and still fail badly when asked to predict beyond it. That matters for soil carbon under a changing climate, where we often need to make predictions outside the conditions we have already observed.</p>
+<p>A different use of AI sits at the workflow level. Agentic systems are not new biogeochemical models. They are tools for coordinating complex tasks, such as assembling data, selecting and calibrating models, comparing scenarios, and documenting provenance. That could make them useful assistants as modelling increasingly depends on linked data products, multiple sensors, and hybrid computational methods.</p>
+<p>Even so, agentic AI should be understood as part of the modelling workflow, not as a substitute for scientific reasoning. It may help researchers manage complexity, but it still depends on the quality of the data, the design of the model, and the validity of the assumptions built into the system. Weak science cannot be rescued by better orchestration.</p>
+<p>Will AI replace biogeochemical models? Probably not. A more likely future is that AI changes the role of the biogeochemical model itself. Rather than acting as a stand-alone predictor, the process-based model becomes part of a larger scientific system that combines improved measurements and sensing, machine-learning emulators and inference methods, and perhaps agentic tools to manage the workflow. In that system, the process model still matters because it provides structure, interpretability, and scientific discipline.</p>
+<p>This is the larger message of next-generation modelling. Older models succeeded partly because they made the problem manageable when data were scarce. Newer models are more ambitious because they try to represent more of the real processes that drive environmental change. But that ambition only pays off if it is matched by equally ambitious observation systems and smarter computational tools. The challenge is no longer simply to build more complex models; it is to build modelling frameworks that can learn from new data without losing touch with mechanism, constraint, and explanation.</p>
+<p>If we can achieve that balance, the rewards are substantial. Together, they can sharpen predictions of soil carbon change and deepen our understanding of the biogeochemical cycles that support ecosystems, agriculture, and climate stability. The future is unlikely to belong to either approach alone, but to combinations that allow us to observe more, infer better, and understand more clearly how soil and the environment work.</p>
+<section id="references" class="level3">
+<h3 class="anchored" data-anchor-id="references">References</h3>
+<p>Zhang, M. and Viscarra Rossel, R.A. (2026). Enhanced predictions of measurable soil carbon pools in the Australian rangelands with the Millennial v2 model. <em>Geoderma</em>, 469, 117811. <a href="https://doi.org/10.1016/j.geoderma.2026.117811" class="uri">https://doi.org/10.1016/j.geoderma.2026.117811</a></p>
+<p>Alexandrov, G.A. (2025). When does artificial intelligence replace process-based models in ecological modelling? <em>Ecological Modelling</em>, 499, 110923. <a href="https://doi.org/10.1016/j.ecolmodel.2024.110923" class="uri">https://doi.org/10.1016/j.ecolmodel.2024.110923</a></p>
+
+
+</section>
+
+ ]]></description>
+  <category>soil science</category>
+  <category>soil carbon</category>
+  <category>biogeochemical modelling</category>
+  <category>soil carbon modelling</category>
+  <guid>https://slsl-curtin.github.io/posts/2026-04-15-carbonmodelling/</guid>
+  <pubDate>Tue, 14 Apr 2026 16:00:00 GMT</pubDate>
+  <media:content url="https://slsl-curtin.github.io/images/AI_generated_soilcarbonmodelling.png" medium="image" type="image/png" height="78" width="144"/>
+</item>
+<item>
+  <title>Why soil sensing needs more than spectroscopy</title>
+  <dc:creator>RAVR, SLSL</dc:creator>
+  <link>https://slsl-curtin.github.io/posts/2026-04-02-libs/</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<p>For the past twenty years or so, soil sensing has been almost synonymous with soil spectroscopy. Visible, near-infrared and mid-infrared diffuse reflectance spectroscopy have rightly earned their place: they are fast, non-destructive, require minimal sample preparation, and can estimate dozens of soil properties from measurement of a single spectrum. Thousands of papers, multiple global and continental spectral libraries, and a growing number of commercial instruments testify to the success of the approach. If you attend a soil science conference and wander into a sensing session, you could be forgiven for thinking spectroscopy is the only game in town.</p>
+<p>But it is not, and it should not be. Spectroscopy works by measuring how soil absorbs and reflects light across a range of wavelengths. It is powerful for properties that leave strong spectral signatures, such as organic carbon, clay mineralogy, moisture, but it is fundamentally an indirect method. It infers composition from molecular vibrations and electronic transitions, not from the elements themselves. When you need to know what elements are actually present in a soil, and at what concentrations, spectroscopy struggles. It cannot easily distinguish total elemental concentrations from the molecular context they sit in, and for elements at low abundances or without distinctive absorption features, it can be effectively blind. That is a significant gap if your interest is in nutrient availability, contamination, or the elemental stoichiometry that increasingly links soil chemistry to soil biology.</p>
+<p>The soil sensing community has, understandably, ridden the spectroscopy wave hard. But a wave is not the ocean. There are other technologies that have also been maturing, and an interesting one is Laser-Induced Breakdown Spectroscopy, or LIBS.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://slsl-curtin.github.io/images/soil_sensing.png" class="img-fluid figure-img" style="width:100.0%"></p>
+<figcaption><em>The diversity of soil sensing technologies reflects the complexity of soil—spanning the electromagnetic spectrum and beyond.</em></figcaption>
+</figure>
+</div>
+<section id="firing-lasers-at-soil-a-short-history" class="level2">
+<h2 class="anchored" data-anchor-id="firing-lasers-at-soil-a-short-history">Firing lasers at soil: a short history</h2>
+<p>The principle behind LIBS is simple. Fire a high-energy laser pulse at a material, ablate a tiny amount of its surface, and create a transient plasma–a micro-explosion, essentially, that briefly reaches temperatures hotter than the surface of the sun. As that plasma cools over a few microseconds, the excited atoms radiate light at wavelengths characteristic of each element present. Capture that light with a spectrometer and you have a simultaneous multi-element fingerprint of whatever you just vaporised.</p>
+<p>The phenomenon was first observed in the 1960s, almost as soon as lasers existed. For decades it remained a bench-top technique, confined to physics and analytical chemistry laboratories where it found a natural home in metallurgy and industrial quality control. Useful, but bulky, expensive, and nowhere near portable for field use. Through the 1970s and 80s the instrumentation improved incrementally, and by the early 1990s LIBS had accumulated a respectable literature on metals, alloys, geological samples and industrial materials. Soils, however, were barely on the radar.</p>
+<p>That changed in the mid-1990s, driven by the need to screen contaminated sites for toxic heavy metals. In 1996, Eppler and colleagues at Los Alamos National Laboratory published a rigorous benchtop study of matrix effects on lead and barium detection in soils, while Ciucci’s group in Italy independently demonstrated time-resolved LIBS for trace pollutants in soil. That same year, Los Alamos described the first transportable LIBS system for field-based soil analysis, and Theriault and Lieberman field-deployed a LIBS probe for rapid delineation of metal contamination. Benchtop and field-portable development ran in parallel from the start.</p>
+<p>In 2001, Cremers and colleagues extended LIBS to soil carbon, reporting a strong correlation between emission-line ratios and total carbon determined by dry combustion. That opened the door to broader soil science applications, and through the following decade the work expanded to macro- and micronutrients, heavy metals, pH, and soil texture via elemental proxies, accelerated by the miniaturisation of solid-state lasers and spectrometers, and a growing demand for rapid, multi-element characterisation that conventional lab methods like ICP-OES, ICP-MS, and wet chemistry, could not deliver at scale. Truly handheld instruments arrived around 2013–2014, SciAps introduced the first commercial handheld LIBS analyser with enough laser energy to produce adequate spectra from soil. A technique that once required an optical bench could now be carried to the field in a case the size of a power drill.</p>
+<p>That portability matters enormously. Conventional elemental analysis means collecting a sample, shipping it to a laboratory, dissolving it in acid, and running it through an ICP instrument, days to weeks, tens to hundreds of dollars per sample per element. Handheld LIBS promises seconds, on site, for all elements simultaneously. The catch is that “in principle” and “in practice” are separated by a thicket of analytical challenges: matrix effects, sample heterogeneity, sample preparation, instrument precision, and the sheer complexity of soil as a material.</p>
+</section>
+<section id="getting-the-fundamentals-right" class="level2">
+<h2 class="anchored" data-anchor-id="getting-the-fundamentals-right">Getting the fundamentals right</h2>
+<p>This brings us to our recent paper in the <a href="https://doi.org/10.1111/ejss.70305"><em>European Journal of Soil Science</em></a> (Hu et al.&nbsp;2026), which deals with one of the less glamorous but entirely essential questions: what does it actually take to get reliable measurements from a handheld LIBS instrument when the target is soil?</p>
+<p>The short answer is: more than you might think. The work systematically investigates how grinding time, binder addition, and soil texture affect pellet quality, spectral signal, and measurement precision. Sandy soils, it turns out, are particularly problematic–they produce weak, crumbly pellets with poor cohesion, leading to noisy, variable signals. Grinding longer helps. Adding a binder like potassium bromide helps more, especially for sandier samples. But the effects are element-dependent: what improves the signal-concentration relationship for carbon and iron can have little effect on silicon, and can even complicate matters for aluminium. There is no single recipe that optimises everything.</p>
+<p>The paper also quantifies something that handheld LIBS studies have largely sidestepped: between-day reproducibility. Most studies report within-session repeatability, which is the easy part. The harder question is whether you get the same answer on Monday as you do on Wednesday, and the answer, consistent with bench-top LIBS literature, is “not quite”. Day-to-day variability is real, influenced by both instrument drift and subtle changes in sample condition, and it means that careful experimental design–measuring everything on the same day where possible–is not a luxury but a necessity.</p>
+<p>These are the kinds of foundational details that determine whether a promising technology matures into a trusted analytical tool or remains a laboratory curiosity with impressive but irreproducible results. They are not the most exciting findings, but they are among the most important.</p>
+</section>
+<section id="why-we-need-more-than-one-lens" class="level2">
+<h2 class="anchored" data-anchor-id="why-we-need-more-than-one-lens">Why we need more than one lens</h2>
+<p>The instinct to compare sensing technologies as rivals—LIBS versus spectroscopy versus pXRF—misses the point. Each method interrogates soil in a fundamentally different way, and those differences are features, not bugs.</p>
+<p>vis–NIR and mid-infrared spectroscopy read the molecular composition of soil: the bonds in organic functional groups, those of water molecules bound to clay surfaces, the crystalline lattice vibrations of minerals. They are superb at estimating organic matter, clay content, cation exchange capacity and moisture, for example. But they cannot tell you the total concentration of aluminium or iron or silicon in any direct sense. They see the bonds between molecules, not atoms.</p>
+<p>LIBS, by contrast, sees atoms. It ablates the sample and reads the elemental emission lines directly. It can detect light elements–carbon, nitrogen, even hydrogen–that are invisible to portable X-ray fluorescence. It provides spatially resolved elemental maps at sub-millimetre scales, which is valuable for understanding how elements are distributed within a sample or across a soil surface. But it is micro-destructive, sensitive to how the sample is presented, and affected by matrix effects that can make the relationship between signal intensity and actual elemental concentration surprisingly non-linear.</p>
+<p>Portable XRF fills yet another niche: it handles heavier elements from around magnesium upward with some sample preparation and no sample destruction, but it is blind to the very elements–carbon, nitrogen, phosphorus–that matter most for understanding soil organic matter, fertility and biological function.</p>
+<p>The point is not that one of these is better than the others. A soil sample measured with vis–NIR spectroscopy, mid-infrared spectroscopy, then analysed with handheld LIBS, and perhaps also measured with pXRF, would yield a chemical portrait far richer than any single technique could provide. The organic matter and mineralogy from spectroscopy, the light-element concentrations from LIBS, and the heavy trace elements from pXRF. Together, these start to approach a comprehensive characterisation, rapidly and more affordably than conventional methods. Sensor fusion is where the real analytical power lies, but it requires the community to invest in multiple sensing platforms rather than defaulting to the one it already knows best.</p>
+</section>
+<section id="the-next-decade" class="level2">
+<h2 class="anchored" data-anchor-id="the-next-decade">The next decade</h2>
+<p>The soil sensing field has been spectroscopy-centric for good reason, but the next decade needs to be more pluralistic. We need sensing approaches that can characterise soils from multiple angles–molecular, elemental, physical–and we need the data fusion and machine learning methods to integrate these complementary views into coherent, actionable information. LIBS is one important piece of that puzzle. Geophysical methods–electromagnetic induction, ground-penetrating radar, gamma-ray spectrometry, electrochemical sensing–are another. Hyperspectral imaging and technologies we have not yet imagined will add further dimensions.</p>
+<p>The goal is not to crown a single champion technology but to assemble a diverse, interoperable sensing ecosystem that matches the complexity of the material it is trying to characterise. Soil is arguably the most complex material on the surface of the Earth: spatially variable, temporally dynamic, chemically heterogeneous, biologically alive. It seems only fitting that understanding it should demand more than one way of looking.</p>
+</section>
+<section id="references" class="level2">
+<h2 class="anchored" data-anchor-id="references">References</h2>
+<p>Ciucci, A., Palleschi, V., Rastelli, S. et al.&nbsp;(1996). Trace pollutants analysis in soil by a time-resolved laser-induced breakdown spectroscopy technique. <em>Applied Physics B</em>, 63, 185–190. <a href="https://doi.org/10.1007/BF01095271">doi.org/10.1007/BF01095271</a></p>
+<p>Cremers, D.A., Ebinger, M.H., Breshears, D.D., Unkefer, P.J., Kammerdiener, S.A., Ferris, M.J., Catlett, K.M. &amp; Brown, J.R. (2001). Measuring total soil carbon with laser-induced breakdown spectroscopy (LIBS). <em>Journal of Environmental Quality</em>, 30, 2202–2206. <a href="https://doi.org/10.2134/jeq2001.2202">doi.org/10.2134/jeq2001.2202</a></p>
+<p>Cremers, D.A., Ferris, M.J. &amp; Davies, M. (1996). Transportable laser-induced breakdown spectroscopy (LIBS) instrument for field-based soil analysis. <em>Proceedings of SPIE</em>, 2835, 190–200. <a href="https://doi.org/10.1117/12.259772">doi.org/10.1117/12.259772</a></p>
+<p>Eppler, A.S., Cremers, D.A., Hickmott, D.D., Ferris, M.J. &amp; Koskelo, A.C. (1996). Matrix effects in the detection of Pb and Ba in soils using laser-induced breakdown spectroscopy. <em>Applied Spectroscopy</em>, 50, 1175–1181. <a href="https://doi.org/10.1366/00037029639051">doi.org/10.1366/00037029639051</a></p>
+<p>Hu, Y., Cross, A., Shen, Z. &amp; Viscarra Rossel, R.A. (2026). Soil sensing with a handheld LIBS: Effect of sample preparation and instrument precision. European Journal of Soil Science, 77(2), e70305. <a href="https://doi.org/10.1111/ejss.70305">doi:10.1111/ejss.70305</a>.</p>
+<p>Theriault, G.A. &amp; Lieberman, S.H. (1996). Field deployment of a LIBS probe for rapid delineation of metals in soils. <em>Proceedings of SPIE</em>, 2835. <a href="https://doi.org/10.1117/12.259760">doi.org/10.1117/12.259760</a></p>
+
+
+</section>
+
+ ]]></description>
+  <category>soil science</category>
+  <category>sensing</category>
+  <category>LIBS</category>
+  <category>spectroscopy</category>
+  <guid>https://slsl-curtin.github.io/posts/2026-04-02-libs/</guid>
+  <pubDate>Wed, 01 Apr 2026 16:00:00 GMT</pubDate>
+  <media:content url="https://slsl-curtin.github.io/images/soil_sensing.png" medium="image" type="image/png" height="45" width="144"/>
+</item>
+<item>
+  <title>From slogan to system: a sensing‑enabled view of soil health</title>
+  <dc:creator>RAVR, SLSL</dc:creator>
+  <link>https://slsl-curtin.github.io/posts/2026-03-16-soilhealthpaper/</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<p>Soil health has become one of those phrases everyone likes to use and almost no one can measure, which is a problem if you’re writing laws, paying for “regeneration”, or trying to reverse degradation before 2030. The paper by <a href="https://soil.copernicus.org/articles/12/227/2026/soil-12-227-2026.html">Hu et al.&nbsp;(2026) in <em>SOIL</em></a> argue that the only way out of that trap is to do two things at once: tighten the science and super‑charge the measurements.</p>
+<p>First, it reframes soil health in a way that is both intuitive and quietly radical. Instead of asking “Is this soil good for what we want to do with it?”, the authors ask “How close is this soil to what it could be under minimally disturbed conditions for its own ecosystem?” Soil health becomes the ecological condition of a specific soil relative to its soil‑specific potential, not its performance against a particular agronomic ideal. Only after that ecological status is established do they interpret it in terms of ecosystem services, policy targets or farm productivity. That seemingly simple separation–health first, utility second–cuts through decades of recycled, human‑centric definitions that have made soil health scientifically fuzzy but politically fashionable. It also means a soil’s health can be assessed independently of whether it suits any given land use, instead of letting whichever interest group is loudest set the definition.</p>
+<p><img src="https://slsl-curtin.github.io/images/soil_health2.jpg" class="img-fluid" style="width:100.0%"></p>
+<p>Second, Hu et al.&nbsp;argue that if we take this definition seriously, conventional lab analysis simply cannot keep up. Soil processes are spatially variable and temporally dynamic; sending a handful of samples to a central lab once or twice a year is like diagnosing a heart condition from an annual pulse check. The paper makes the case that proximal, laboratory and remote sensing, combined with statistical modelling, machine learning and AI, are not just helpful upgrades but the only realistic way to generate dense, repeatable, and affordable information on the physical, chemical and biological state of soils across landscapes. Spectroscopy, geophysics, elemental sensors and multi‑sensor fusion become the measurement “infrastructure” for soil health, in the same way satellites are now infrastructure for weather and climate. Without sensing, there is no realistic way to assemble the large, consistent datasets needed for robust thresholds, or to make EU‑style ‘healthy soil by 2030’ targets operational rather than aspirational.</p>
+<p>The real contribution of their paper is the way these two moves fit together into an operational framework. On the conceptual side, the authors give soil health a clear, testable meaning that works in croplands, rangelands, forests, wetlands and mine sites alike, and that still connects cleanly to the UN SDGs and ecosystem‑service language policymakers use. Methodologically, they lay out a sensing‑enabled workflow, from goal setting and indicator selection through sampling design, multi‑sensor acquisition, data fusion and thresholding, that is explicitly built for scale, uncertainty management and decision support.</p>
+<p>This shifts soil health from being mainly a metaphor and communication tool to being a measurable systems property with a technology roadmap attached. It points soil science towards a future where high‑throughput sensing and transfer‑learned models allow local land managers, not just national agencies or big labs, to track how close their soils are to their ecological potential, and how management is moving that trajectory over time. In a field long constrained by expensive, sparse data, that is a genuinely transformative proposition.</p>
+
+
+
+ ]]></description>
+  <category>soil science</category>
+  <category>soil health</category>
+  <category>sustainable development</category>
+  <category>SDGs</category>
+  <guid>https://slsl-curtin.github.io/posts/2026-03-16-soilhealthpaper/</guid>
+  <pubDate>Sun, 15 Mar 2026 16:00:00 GMT</pubDate>
+  <media:content url="https://slsl-curtin.github.io/images/soil_health2.jpg" medium="image" type="image/jpeg" height="47" width="144"/>
+</item>
+<item>
+  <title>Landscapes, soils, and the stories they tell</title>
+  <dc:creator>RAVR, SLSL</dc:creator>
+  <link>https://slsl-curtin.github.io/posts/2026-02-13-lsse_unit/</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<p>Landscapes and soils shape many of the environmental challenges we face, from food production and water security to biodiversity conservation and climate change. Our new second year unit, <a href="https://handbook.curtin.edu.au/units/unit-ug-landscapes-soils-and-surface-environments--enst2007v1"><em>ENST2007: Landscapes, Soils and Surface Environments (LSSE)</em></a> introduces students to the science needed to understand these systems and manage them responsibly. The unit uses the <a href="https://www.un.org/sustainabledevelopment/">United Nations Sustainable Development Goals (SDGs)</a> as a broad point of reference, with its primary focus being on the underlying processes that govern how landscapes, soils and surface environments function.</p>
+<p><img src="https://slsl-curtin.github.io/images/jarrah.png" class="img-fluid" style="width:100.0%"></p>
+<p>The unit begins with the foundations of landscape and soil science. Students examine how geology, climate, organisms, topography and time interact to create different soils and landforms. For example, why do the higher-rainfall lateritic uplands of the Darling Plateau support tall jarrah–marri forest, while the deep, freely draining sands of the Swan Coastal Plain typically sustain more open Banksia woodlands? How do soil texture, structure and carbon content influence water storage, plant growth and susceptibility to erosion? These questions are explored through core principles of soil formation, spatial variability and measurement.</p>
+<p>The focus then shifts to dynamic surface environments. Students examine the soil–plant–atmosphere continuum as a coupled system that regulates water movement, energy exchange and plant productivity. Through watershed hydrology and sediment transport, they analyse how rainfall is partitioned into infiltration, runoff, evapotranspiration and groundwater recharge, and how these pathways influence erosion, sediment redistribution and landscape connectivity. The unit also explores the biogeochemical cycling of carbon, nitrogen and phosphorus as fundamental processes that shape nutrient availability, soil organic matter dynamics and ecosystem function. These cycles connect biological activity, mineral weathering and hydrological movement, helping explain feedbacks between vegetation, soil structure and climate. Understanding these linked processes provides a scientific basis for interpreting disturbance, degradation and recovery in landscapes.</p>
+<p>A distinctive aspect of the unit is its engagement with Indigenous knowledge systems and <a href="https://www.publishing.csiro.au/book/7949/">two-way science</a>. Students consider Indigenous perspectives on country, land stewardship and resilience, and explore how these can inform and complement quantitative soil and landscape science. This integration broadens the way environmental problems are understood and addressed.</p>
+<p>Teaching combines conceptual and applied learning. Workshops introduce key ideas such as spatial organisation, soil–plant–atmosphere interactions and landscape evolution. Tutorials extend these ideas through data analysis using R and spatial tools. Students develop practical skills in sampling design, estimation, interpretation and reproducible workflows, reflecting contemporary environmental science practice.</p>
+<p>Assessment mirrors how environmental scientists work. Workshop tasks build analytical confidence. A major management brief requires students to integrate soils, hydrology, sediment processes and knowledge systems into a coherent response to a complex scenario. An oral examination assesses understanding of core processes and the ability to explain and apply them clearly.</p>
+<p><em>ENST2007 LSSE</em> is ultimately about learning to read landscapes systematically: to connect soil properties, vegetation, hydrology and climate into a coherent understanding of how surface environments function. The SDGs sit in the background as a guide to why this knowledge matters, but the unit itself is grounded in scientific principles and practical skills.</p>
+<p>By the end of the unit, students will have a more integrated understanding of landscape systems and greater confidence in analysing them critically, drawing on both quantitative environmental science and Indigenous knowledge to inform responsible land management.</p>
+
+
+
+ ]]></description>
+  <category>soil science</category>
+  <category>landscape science</category>
+  <category>geospatial science</category>
+  <category>hydrology</category>
+  <category>Indigenous knowledge</category>
+  <category>SDGs</category>
+  <guid>https://slsl-curtin.github.io/posts/2026-02-13-lsse_unit/</guid>
+  <pubDate>Thu, 12 Feb 2026 16:00:00 GMT</pubDate>
+  <media:content url="https://slsl-curtin.github.io/images/jarrah.png" medium="image" type="image/png" height="80" width="144"/>
+</item>
+</channel>
+</rss>

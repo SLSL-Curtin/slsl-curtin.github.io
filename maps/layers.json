@@ -1,0 +1,76 @@
+{
+ "layers": [
+  {
+   "id": "elevation",
+   "title": "Elevation",
+   "group": "Test layer",
+   "units": "m",
+   "about": "Height of the land above sea level. This layer is here to test the viewer. Replace it with the laboratory's maps.",
+   "paper": "",
+   "blog": "",
+   "citation": "",
+   "test": true,
+   "download": false,
+   "image": "tiles/elevation.png",
+   "data": "data/elevation.tif",
+   "bounds": [
+    112.91248,
+    -43.63829,
+    153.64247,
+    -9.9983
+   ],
+   "range": [
+    0,
+    1000
+   ],
+   "decimals": 0,
+   "colours": [
+    "#f7edd3",
+    "#ead29c",
+    "#dfb76f",
+    "#d09545",
+    "#b7651b",
+    "#955016",
+    "#713916",
+    "#4d2819",
+    "#2b211b"
+   ]
+  },
+  {
+   "id": "hillshade",
+   "title": "Hillshade",
+   "group": "Test layer",
+   "units": "",
+   "about": "Shaded relief of the land surface. A second test layer, so that the compare control can be tried.",
+   "paper": "",
+   "blog": "",
+   "citation": "",
+   "test": true,
+   "download": false,
+   "image": "tiles/hillshade.png",
+   "data": "data/hillshade.tif",
+   "bounds": [
+    112.92177,
+    -43.63992,
+    153.63277,
+    -9.14392
+   ],
+   "range": [
+    0.5,
+    1.1
+   ],
+   "decimals": 2,
+   "colours": [
+    "#14211c",
+    "#303c37",
+    "#4c5652",
+    "#68716d",
+    "#848b87",
+    "#a0a6a2",
+    "#bcc1bd",
+    "#d8dbd8",
+    "#f3f5f2"
+   ]
+  }
+ ]
+}

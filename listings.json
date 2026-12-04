@@ -1,0 +1,36 @@
+[
+  {
+    "listing": "/publications.html",
+    "items": []
+  },
+  {
+    "listing": "/blog.html",
+    "items": [
+      "/posts/2026-11-30-teaching-soil/index.html",
+      "/posts/2026-07-14-sandyclay/index.html",
+      "/posts/2026-05-18-bactfung/index.html",
+      "/posts/2026-05-13-csat/index.html",
+      "/posts/2026-04-15-carbonmodelling/index.html",
+      "/posts/2026-04-02-libs/index.html",
+      "/posts/2026-03-16-soilhealthpaper/index.html",
+      "/posts/2026-02-13-lsse_unit/index.html"
+    ]
+  },
+  {
+    "listing": "/index.html",
+    "items": [
+      "/posts/2026-11-30-teaching-soil/index.html",
+      "/posts/2026-07-14-sandyclay/index.html",
+      "/posts/2026-05-18-bactfung/index.html",
+      "/posts/2026-05-13-csat/index.html",
+      "/posts/2026-04-15-carbonmodelling/index.html",
+      "/posts/2026-04-02-libs/index.html",
+      "/posts/2026-03-16-soilhealthpaper/index.html",
+      "/posts/2026-02-13-lsse_unit/index.html"
+    ]
+  },
+  {
+    "listing": "/people.html",
+    "items": []
+  }
+]

@@ -1,0 +1,28 @@
+.soil-teaching-illustrated {
+  display: flow-root;
+}
+
+.soil-teaching-inset {
+  float: right;
+  width: 42%;
+  max-width: 320px;
+  margin: 0.25rem 0 1rem 1.5rem;
+}
+
+.soil-teaching-inset img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.soil-teaching-inset p {
+  margin: 0;
+}
+
+@media (max-width: 600px) {
+  .soil-teaching-inset {
+    float: none;
+    width: 85%;
+    margin: 0 auto 1.5rem;
+  }
+}
