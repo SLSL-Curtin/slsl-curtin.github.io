@@ -50,7 +50,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-f6b45f8190e4567e6ac7a5992d0fc14e.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-3cc9303e92cff4a386433616574725a3.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -78,6 +78,51 @@ ul.task-list li input[type="checkbox"] {
   }
 }</script>
 <script>
+
+  window.document.addEventListener("DOMContentLoaded", function (_event) {
+    const listingTargetEl = window.document.querySelector('#listing-current-projects .list');
+    if (!listingTargetEl) {
+      // No listing discovered, do not attach.
+      return; 
+    }
+
+    const options = {
+      valueNames: ['listing-title','listing-period','listing-href',{ data: ['index'] },{ data: ['categories'] }],
+      
+      searchColumns: ["listing-title","listing-period","listing-href"],
+    };
+
+    window['quarto-listings'] = window['quarto-listings'] || {};
+    window['quarto-listings']['listing-current-projects'] = new List('listing-current-projects', options);
+
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  });
+  
+
+  window.document.addEventListener("DOMContentLoaded", function (_event) {
+    const listingTargetEl = window.document.querySelector('#listing-recent-papers .list');
+    if (!listingTargetEl) {
+      // No listing discovered, do not attach.
+      return; 
+    }
+
+    const options = {
+      valueNames: ['listing-title','listing-authors','listing-journal','listing-year','listing-theme','listing-doi','listing-blog','listing-summary',{ data: ['index'] },{ data: ['categories'] }],
+      page: 25,
+    pagination: { item: "<li class='page-item'><a class='page page-link' href='#'></a></li>" },
+      searchColumns: ["listing-title","listing-authors","listing-journal","listing-year","listing-theme","listing-doi","listing-blog","listing-summary"],
+    };
+
+    window['quarto-listings'] = window['quarto-listings'] || {};
+    window['quarto-listings']['listing-recent-papers'] = new List('listing-recent-papers', options);
+
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  });
+  
 
   window.document.addEventListener("DOMContentLoaded", function (_event) {
     const listingTargetEl = window.document.querySelector('#listing-latest-posts .list');
@@ -218,87 +263,251 @@ window.Quarto = {
 
 
 <!-- The home page is laid out by hand so that it can use full-width bands.
-     Edit the text between the tags. The three blog cards fill in by themselves from the newest posts. -->
+     Edit the text between the tags. The blog cards fill in by themselves from the newest posts. -->
+<!-- START: Block Hero -->
 <section class="hero home-dark">
-<div class="hero-text">
-<div>
-<div class="eyebrow">Curtin University · Perth, Western Australia</div>
-<h1>Understanding soil across space and time.</h1>
-</div>
-<div>
-<p>We study how soils work, store carbon, recover and stay healthy. To do this, we combine soil science, ecology and agroecology with sensing and spectroscopy, soil–landscape modelling, statistical modelling, geostatistics and machine learning.</p>
-<div class="button-row">
-<a class="btn-gold" href="research/index.html">See our research</a>
-<a class="btn-line" href="blog.html">Read the blog</a>
-</div>
-</div>
-</div>
-<img class="hero-art" src="images/site/hero.jpg" width="2880" height="1200" alt="Illustration of Australian vegetation and soils across a landscape at dusk: banksia, grass trees and kangaroo paws on pale sand, tall eucalypts and wattles in woodland, mallee on cracking clay, and mulga, spinifex and a boab on red earth, with roots reaching down through the soil horizons.">
+  <div class="hero-text">
+    <div>
+      <div class="eyebrow">Curtin University · Perth, Western Australia</div>
+      <h1>Understanding soil across space and time.</h1>
+    </div>
+    <div>
+      <p>We study how soils work, store carbon, recover and stay healthy. To do this, we combine soil science, ecology and agroecology with sensing and spectroscopy, soil–landscape modelling, statistical modelling, geostatistics and machine learning.</p>
+      <div class="button-row">
+        <a class="btn-gold" href="research/index.html">See our research</a>
+        <a class="btn-line" href="blog.html">Read the blog</a>
+      </div>
+    </div>
+  </div>
+  <img class="hero-art" src="images/site/hero.jpg" width="2880" height="1200" alt="Illustration of Australian vegetation and soils across a landscape at dusk: banksia, grass trees and kangaroo paws on pale sand, tall eucalypts and wattles in woodland, mallee on cracking clay, and mulga, spinifex and a boab on red earth, with roots reaching down through the soil horizons.">
 </section>
+<!-- END: Block Hero -->
 
+<!-- START: Block What We Work On -->
 <section class="home-white">
-<div class="wrap">
-<div class="section-head">
-<div>
-<h2>What we work on</h2>
-<p>Our research has practical ends: healthier soils, more carbon in the ground, restored ecosystems and sustainable farming.</p>
-</div>
-<a class="more" href="research/index.html">All projects →</a>
-</div>
-<div class="cards themes">
-<a class="card-box theme-card" href="research/index.html#soil-carbon">
-<img class="theme-art" src="images/site/theme-carbon.jpg" width="1200" height="750" loading="lazy" alt="Hand-drawn style illustration of a soil profile with a tree and its roots. Dark crumbs of organic carbon are dense near the surface and thin out with depth.">
-<h3>Soil carbon science</h3>
-</a>
-<a class="card-box theme-card" href="research/index.html#soil-health-and-restoration">
-<img class="theme-art" src="images/site/theme-health.jpg" width="1200" height="750" loading="lazy" alt="Hand-drawn style illustration of land recovering. Bare, cracked red ground on the left gives way to dark topsoil with seedlings, kangaroo paws, a wattle and a grass tree on the right, under a rising sun.">
-<h3>Soil health &amp; restoration</h3>
-</a>
-<a class="card-box theme-card" href="research/index.html#soillandscape-modelling">
-<img class="theme-art" src="images/site/theme-modelling.jpg" width="1200" height="750" loading="lazy" alt="Hand-drawn style illustration of a soil map. Bands of green, sand, ochre and red soil units cross the picture, with contour lines, a survey grid and sample points drawn over them.">
-<h3>Soil–landscape modelling</h3>
-</a>
-<a class="card-box theme-card" href="research/index.html#statistics-and-machine-learning">
-<img class="theme-art" src="images/site/theme-learning.jpg" width="1200" height="750" loading="lazy" alt="Hand-drawn style illustration of statistical modelling and machine learning. A web of connected nodes fills the dark sky. Across it runs a fitted curve inside a band showing its uncertainty, with dots in soil colours scattered around it, above layers of soil.">
-<h3>(Geo)statistics &amp; machine learning</h3>
-</a>
-<a class="card-box theme-card" href="research/index.html#sensing-and-spectroscopy">
-<img class="theme-art" src="images/site/theme-sensing.jpg" width="1200" height="750" loading="lazy" alt="Hand-drawn style illustration of a spectrum rising from the soil. The area under a wavy spectral curve is washed in bands of colour from violet through green and yellow to deep red.">
-<h3>Sensing &amp; spectroscopy</h3>
-</a>
-</div>
-</div>
-</section>
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <h2>What we work on</h2>
+        <p>Our research has practical ends: healthier soils, more carbon in the ground, restored ecosystems and sustainable farming.</p>
+      </div>
+      <a class="more" href="research/index.html">All projects →</a>
+    </div>
 
+    <div class="cards themes">
+      <a class="card-box theme-card" href="research/index.html#soil-carbon">
+        <img class="theme-art" src="images/site/theme-carbon.jpg" width="1200" height="750" loading="lazy" alt="Hand-drawn style illustration of a soil profile with a tree and its roots. Dark crumbs of organic carbon are dense near the surface and thin out with depth.">
+        <h3>Soil carbon science</h3>
+      </a>
+
+      <a class="card-box theme-card" href="research/index.html#soil-health-and-restoration">
+        <img class="theme-art" src="images/site/theme-health.jpg" width="1200" height="750" loading="lazy" alt="Hand-drawn style illustration of land recovering. Bare, cracked red ground on the left gives way to dark topsoil with seedlings, kangaroo paws, a wattle and a grass tree on the right, under a rising sun.">
+        <h3>Soil health &amp; restoration</h3>
+      </a>
+
+      <a class="card-box theme-card" href="research/index.html#soillandscape-modelling">
+        <img class="theme-art" src="images/site/theme-modelling.jpg" width="1200" height="750" loading="lazy" alt="Hand-drawn style illustration of a soil map. Bands of green, sand, ochre and red soil units cross the picture, with contour lines, a survey grid and sample points drawn over them.">
+        <h3>Soil–landscape modelling</h3>
+      </a>
+
+      <a class="card-box theme-card" href="research/index.html#statistics-and-machine-learning">
+        <img class="theme-art" src="images/site/theme-learning.jpg" width="1200" height="750" loading="lazy" alt="Hand-drawn style illustration of statistical modelling and machine learning. A web of connected nodes fills the dark sky. Across it runs a fitted curve inside a band showing its uncertainty, with dots in soil colours scattered around it, above layers of soil.">
+        <h3>(Geo)statistics &amp; machine learning</h3>
+      </a>
+
+      <a class="card-box theme-card" href="research/index.html#sensing-and-spectroscopy">
+        <img class="theme-art" src="images/site/theme-sensing.jpg" width="1200" height="750" loading="lazy" alt="Hand-drawn style illustration of a spectrum rising from the soil. The area under a wavy spectral curve is washed in bands of colour from violet through green and yellow to deep red.">
+        <h3>Sensing &amp; spectroscopy</h3>
+      </a>
+    </div>
+  </div>
+</section>
+<!-- END: Block What We Work On -->
+
+<!-- START: Block Current Projects -->
 <section class="home-dark">
-<div class="wrap split">
-<div>
-<div class="eyebrow">Joint research centre</div>
-<h2 style="margin: 16px 0">Australia–China Joint Research Centre on Next-Generation Soil Carbon Systems</h2>
-<p>With Zhejiang University, we are developing new ways to measure and model soil carbon across Australia's terrestrial and coastal landscapes.</p>
-<p style="margin-top: 24px"><a class="btn-gold" href="research/joint-research-centre.html">About the centre</a></p>
-</div>
-<div>
-<div class="eyebrow" style="color: #9FB0A8; padding-bottom: 14px">Current projects</div>
-<div class="rows">
-<a class="row-item" href="research/index.html#projects"><span>Unlocking the biodiverse recarbonising potential of Australian soils</span><span class="when">2025–2030</span></a>
-<a class="row-item" href="research/index.html#projects"><span>PanGaia soil restoration</span><span class="when">2026–2027</span></a>
-<a class="row-item" href="research/index.html#projects"><span>Deep Soil-C: inexpensive measurement and monitoring of soil carbon stocks</span><span class="when">2022–2026</span></a>
-<a class="row-item" href="research/index.html#projects"><span>Healing Country: an Indigenous-led restoration economy</span><span class="when">2021–2026</span></a>
-</div>
-</div>
-</div>
-</section>
+  <div class="wrap split">
+    <div>
+      <div class="eyebrow">Joint research centre</div>
+      <h2 style="margin: 16px 0">Australia–China Joint Research Centre on Next-Generation Soil Carbon Systems</h2>
+      <p>With Zhejiang University, we are developing new ways to measure and model soil carbon across Australia's terrestrial and coastal landscapes.</p>
+      <p style="margin-top: 24px">
+        <a class="btn-gold" href="research/joint-research-centre.html">About the centre</a>
+      </p>
+    </div>
 
+    <div>
+      <div class="eyebrow" style="color: #9FB0A8; padding-bottom: 14px">Current projects</div>
+<div id="listing-current-projects" class="quarto-listing quarto-listing-container-custom">
+<div class="rows home-list">
+
+  <a class="row-item" href="research/index.html#projects">
+    <span>PanGaia soil restoration</span>
+    <span class="when">2026–2027</span>
+  </a>
+
+  <a class="row-item" href="research/index.html#projects">
+    <span>Unlocking the biodiverse recarbonising potential of Australian soils</span>
+    <span class="when">2025–2030</span>
+  </a>
+
+  <a class="row-item" href="research/index.html#projects">
+    <span>ARC Research Hub in Cyber-Farming for Sustainable and Resilient Agriculture</span>
+    <span class="when">2025–2030</span>
+  </a>
+
+  <a class="row-item" href="research/index.html#projects">
+    <span>Kaolinite and by-products for soil health, carbon sequestration and climate change mitigation</span>
+    <span class="when">2023–2026</span>
+  </a>
+
+</div>
+<div class="listing-no-matching d-none">No matching items</div>
+</div>
+    </div>
+  </div>
+</section>
+<!-- END: Block Current Projects -->
+
+<!-- START: Block Recent Papers -->
 <section>
-<div class="wrap">
-<div class="section-head">
-<div>
-<h2>From the blog</h2>
-<p>New findings, field and laboratory work in progress, and notes on teaching.</p>
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Recent papers</h2>
+      <a class="more" href="publications.html">All publications →</a>
+    </div>
+<div id="listing-recent-papers" class="quarto-listing quarto-listing-container-custom">
+<div class="rows home-list">
+
+  <a class="row-item" href="publications.html">
+    <span>
+      <strong>Teaching soil as a system: interactivity, place, plural knowledge, and AI</strong>
+      <small>SOIL, 12, 1241–1248</small>
+    </span>
+  </a>
+
+  <a class="row-item" href="publications.html">
+    <span>
+      <strong>Global patterns and future dynamics of belowground net primary productivity</strong>
+      <small>Ecological Indicators, 190, 115436</small>
+    </span>
+  </a>
+
+  <a class="row-item" href="publications.html">
+    <span>
+      <strong>Compositional spatial modelling of soil organic and inorganic carbon fractions with calibrated joint uncertainty propagation</strong>
+      <small>Preprint, EGUsphere</small>
+    </span>
+  </a>
+
+  <a class="row-item" href="publications.html">
+    <span>
+      <strong>Estimating soil carbon sequestration potential with mid-IR spectroscopy and explainable machine learning</strong>
+      <small>SOIL, 12, 619–631</small>
+    </span>
+  </a>
+
 </div>
-<a class="more" href="blog.html">All posts →</a>
+<div class="listing-no-matching d-none">No matching items</div>
 </div>
+  </div>
+</section>
+<!-- END: Block Recent Papers -->
+
+<!-- START: Block Tools and Maps -->
+<section class="home-white">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <h2>Tools and maps</h2>
+        <p>Explore our national soil maps and the apps we have built for research and teaching.</p>
+      </div>
+      <a class="more" href="tools.html">All tools →</a>
+    </div>
+
+    <div class="rows">
+      <a class="row-item" href="maps/index.html">
+        <span>
+          <strong>Soil maps of Australia</strong>
+          <small>View, compare and query our national maps</small>
+        </span>
+        <span class="pill">Open maps</span>
+      </a>
+      <a class="row-item" href="tools.html">
+        <span>
+          <strong>GlobeSpeX</strong>
+          <small>Local spectroscopic modelling with global spectra</small>
+        </span>
+        <span class="pill">Coming soon</span>
+      </a>
+      <a class="row-item" href="tools.html">
+        <span>
+          <strong>One-pool soil carbon model</strong>
+          <small>Explore inputs, decomposition and carbon balance</small>
+        </span>
+        <span class="pill">Open app</span>
+      </a>
+    </div>
+  </div>
+</section>
+<!-- END: Block Tools and Maps -->
+
+<!-- START: Block Teaching -->
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <h2>Teaching</h2>
+        <p>Course materials and a plain-language introduction to soil.</p>
+      </div>
+      <a class="more" href="teaching/index.html">All teaching →</a>
+    </div>
+
+    <div class="rows">
+      <a class="row-item" href="teaching/why-study-soils.html">
+        <span>
+          <strong>Why study soils?</strong>
+          <small>What soil is, how it forms and why it matters</small>
+        </span>
+        <span aria-hidden="true">→</span>
+      </a>
+      <a class="row-item" href="teaching/index.html">
+        <span>
+          <strong>ENST2007 Landscapes, Soils and Surface Environments</strong>
+          <small>Slides, notebooks and apps for our second-year unit</small>
+        </span>
+        <span aria-hidden="true">→</span>
+      </a>
+    </div>
+  </div>
+</section>
+<!-- END: Block Teaching -->
+
+<!-- START: Block Study With Us -->
+<section class="home-white">
+  <div class="wrap">
+    <div class="join">
+      <div class="eyebrow">Study with us</div>
+      <h2>Honours, Masters and PhD projects are open now.</h2>
+      <p>Seven projects are on offer, from measuring soil microbial carbon to mapping plant biomass with hyperspectral imagery. If yours is not listed, bring your question.</p>
+      <p style="margin: 24px 0 0">
+        <a class="btn-white" href="study-with-us.html">See open projects</a>
+      </p>
+    </div>
+  </div>
+</section>
+<!-- END: Block Study With Us -->
+
+<!-- START: Block From the blog -->
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <h2>From the blog</h2>
+        <p>New findings, field and laboratory work in progress, and notes on teaching.</p>
+      </div>
+      <a class="more" href="blog.html">All posts →</a>
+    </div>
 <div id="listing-latest-posts" class="quarto-listing quarto-listing-container-custom">
 <div class="cards">
 
@@ -329,55 +538,22 @@ window.Quarto = {
 </div>
 </a>
 
+<a class="card-box" href="./posts/2026-05-13-csat/index.html" data-index="3" data-categories="c29pbCUyMHNjaWVuY2UlMkNzb2lsJTIwY2FyYm9uJTJDY2FyYm9uJTIwc2F0dXJhdGlvbiUyQ3NwZWN0cm9zY29weSUyQ21hY2hpbmUlMjBsZWFybmluZw==" data-listing-date-sort="1778601600000" data-listing-file-modified-sort="1796311363916" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="5" data-listing-word-count-sort="970">
+<img class="card-img" src="./images/cdef_three_maps.png" alt="">
+<div class="card-body-pad">
+<div class="card-meta">13 May 2026</div>
+<h3>The missing number: how much more carbon can soils hold?</h3>
+<p class="clamp">...and how quickly can we measure it? Prompted by a new paper by Hu and Viscarra Rossel (2026) in *SOIL*.</p>
+</div>
+</a>
+
 </div>
 <div class="listing-no-matching d-none">No matching items</div>
 </div>
-</div>
+  </div>
 </section>
+<!-- END: Block From the blog -->
 
-<section class="home-white">
-<div class="wrap split">
-<div>
-<h2>Tools and maps</h2>
-<p class="intro">Explore our national soil maps and the apps we have built for research and teaching.</p>
-<div class="rows">
-<a class="row-item" href="maps/index.html"><span><strong>Soil maps of Australia</strong><small>View, compare and query our national maps</small></span><span class="pill">Open maps</span></a>
-<a class="row-item" href="tools.html"><span><strong>GlobeSpeX</strong><small>Local spectroscopic modelling with global spectra</small></span><span class="pill">Coming soon</span></a>
-<a class="row-item" href="tools.html"><span><strong>One-pool soil carbon model</strong><small>Explore inputs, decomposition and carbon balance</small></span><span class="pill">Open app</span></a>
-</div>
-</div>
-<div>
-<h2>Teaching</h2>
-<p class="intro">Course materials and a plain-language introduction to soil.</p>
-<div class="rows">
-<a class="row-item" href="teaching/why-study-soils.html"><span><strong>Why study soils?</strong><small>What soil is, how it forms and why it matters</small></span><span aria-hidden="true">→</span></a>
-<a class="row-item" href="teaching/index.html"><span><strong>ENST2007 Landscapes, Soils and Surface Environments</strong><small>Slides, notebooks and apps for our second-year unit</small></span><span aria-hidden="true">→</span></a>
-<a class="row-item" href="study-with-us.html"><span><strong>Honours, Masters and PhD projects</strong><small>Research projects you can join</small></span><span aria-hidden="true">→</span></a>
-</div>
-</div>
-</div>
-</section>
-
-<section>
-<div class="wrap split">
-<div>
-<h2>Recent papers</h2>
-<div class="rows" style="margin-top: 24px">
-<a class="row-item" href="publications.html"><span><strong>Teaching soil as a system: interactivity, place, plural knowledge, and AI</strong><small>SOIL, 2026</small></span></a>
-<a class="row-item" href="publications.html"><span><strong>Estimating soil carbon sequestration potential with mid-IR spectroscopy and explainable machine learning</strong><small>SOIL, 2026</small></span></a>
-<a class="row-item" href="publications.html"><span><strong>Enhanced predictions of measurable soil carbon pools in the Australian rangelands with the Millennial v2 model</strong><small>Geoderma, 2026</small></span></a>
-<a class="row-item" href="publications.html"><span><strong>Soil sensing with a handheld LIBS: effect of sample preparation and instrument precision</strong><small>European Journal of Soil Science, 2026</small></span></a>
-</div>
-<p style="margin-top: 20px"><a class="more" href="publications.html">All publications →</a></p>
-</div>
-<div class="join">
-<div class="eyebrow">Study with us</div>
-<h2>Honours, Masters and PhD projects are open now.</h2>
-<p>Seven projects are on offer, from measuring soil microbial carbon to mapping plant biomass with hyperspectral imagery. If yours is not listed, bring your question.</p>
-<p style="margin: 24px 0 0"><a class="btn-white" href="study-with-us.html">See open projects</a></p>
-</div>
-</div>
-</section>
 
 
 
